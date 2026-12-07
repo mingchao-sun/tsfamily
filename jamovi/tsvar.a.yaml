@@ -1,0 +1,184 @@
+name: tsvar
+title: Vector Autoregression
+jas: '1.2'
+version: 1.0.0
+menuGroup: TimeSeries
+menuSubgroup: Multiple Equations
+menuTitle: Vector Autoregression
+menuSubtitle: Lag order, Granger causality, impulse responses
+options:
+- name: data
+  type: Data
+- name: series
+  title: Endogenous series (their order is the Cholesky order)
+  type: Variables
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: time
+  title: Time variable (optional)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: freq
+  title: Frequency
+  type: List
+  options:
+  - name: auto
+    title: Automatic
+  - name: annual
+    title: Annual
+  - name: quarterly
+    title: Quarterly
+  - name: monthly
+    title: Monthly
+  - name: weekly
+    title: Weekly
+  - name: daily
+    title: Daily (trading days)
+  - name: other
+    title: Other
+  default: auto
+- name: logs
+  title: Natural logarithm
+  type: Bool
+  default: false
+- name: exog
+  title: Exogenous variables
+  type: Variables
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: difference
+  title: First differences
+  type: Bool
+  default: false
+- name: lagMethod
+  title: Lag order
+  type: List
+  options:
+  - name: aic
+    title: AIC
+  - name: hqic
+    title: HQIC
+  - name: sbic
+    title: SBIC
+  - name: fpe
+    title: FPE
+  - name: fixed
+    title: Fixed
+  default: aic
+- name: lags
+  title: Number of lags
+  type: Integer
+  default: 2
+  min: 1
+  max: 24
+- name: maxLag
+  title: Maximum lag for the selection (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 24
+- name: det
+  title: Deterministic terms
+  type: List
+  options:
+  - name: none
+    title: None
+  - name: constant
+    title: Constant
+  - name: trend
+    title: Constant and trend
+  default: constant
+- name: seasonal
+  title: Seasonal dummies
+  type: Bool
+  default: false
+- name: selectTable
+  title: Lag order statistics
+  type: Bool
+  default: true
+- name: coefTable
+  title: Coefficients
+  type: Bool
+  default: true
+- name: stability
+  title: Stability
+  type: Bool
+  default: true
+- name: lmTest
+  title: Residual autocorrelation
+  type: Bool
+  default: true
+- name: testLags
+  title: Test up to lag
+  type: Integer
+  default: 2
+  min: 1
+  max: 24
+- name: granger
+  title: Granger causality
+  type: Bool
+  default: true
+- name: irfPlot
+  title: Impulse response plot
+  type: Bool
+  default: true
+- name: irfTable
+  title: Impulse response table
+  type: Bool
+  default: false
+- name: irfType
+  title: Impulse responses
+  type: List
+  options:
+  - name: orth
+    title: Orthogonalised (Cholesky)
+  - name: gen
+    title: Generalised
+  default: orth
+- name: cumulative
+  title: Cumulative responses
+  type: Bool
+  default: false
+- name: horizon
+  title: Horizon
+  type: Integer
+  default: 10
+  min: 1
+  max: 100
+- name: irfCI
+  title: Bootstrap intervals
+  type: Bool
+  default: true
+- name: boot
+  title: Bootstrap replications
+  type: Integer
+  default: 500
+  min: 50
+  max: 5000
+- name: seed
+  title: Random seed
+  type: Integer
+  default: 1
+  min: 0
+  max: 1000000
+- name: ciWidth
+  title: Confidence level
+  type: Number
+  default: 95
+  min: 50
+  max: 99.9
+- name: fevdTable
+  title: Variance decomposition table
+  type: Bool
+  default: true
+- name: fevdPlot
+  title: Variance decomposition plot
+  type: Bool
+  default: false

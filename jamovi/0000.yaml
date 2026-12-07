@@ -1,0 +1,102 @@
+---
+title: Time Series Family
+name: tsfamily
+version: 1.0.0
+jms: '1.0'
+authors:
+  - Mingchao Sun
+maintainer: Mingchao Sun <mingchao.sun@hotmail.com>
+date: '2026-12-08'
+type: R
+description: >-
+  Econometric time series analysis: series checks, unit root tests, time series
+  regression, vector autoregression, cointegration and interrupted time series.
+datasets:
+  - name: Nelson and Plosser macroeconomic series
+    path: nelson_plosser.csv
+    description: >-
+      Annual US series, 1860-1988 (extended Nelson-Plosser data, urca package).
+      All series except interest are natural logarithms. Time variable year.
+  - name: Danish money demand
+    path: denmark.csv
+    description: >-
+      Quarterly Danish data, 1974Q1-1987Q3 (urca package). Time variable
+      quarter.
+  - name: Canadian labour market
+    path: canada.csv
+    description: >-
+      Quarterly data 1980Q1-2000Q4 (vars package). e employment, prod labour
+      productivity, rw real wage, U unemployment rate.
+  - name: Road casualties and the seat belt law (UK)
+    path: seatbelts.csv
+    description: >-
+      Monthly data, 1969-1984. Time variable month; law = 1 once seat belts were
+      compulsory.
+  - name: European stock indices
+    path: eustock.csv
+    description: >-
+      Daily closing prices 1991-1998 (business days). Time variable day (running
+      number).
+  - name: Simulated interrupted time series
+    path: sim_its.csv
+    description: >-
+      96 months with a level change of -5 and a slope change of 0.2 from
+      observation 61.
+  - name: Simulated cointegrated series
+    path: sim_coint.csv
+    description: 200 periods; x is a random walk and y = 1 + 2x + stationary noise.
+analyses:
+  - name: tsdesc
+    title: Series Check and Description
+    menuGroup: TimeSeries
+    menuSubgroup: Preliminary
+    menuTitle: Series Check
+    menuSubtitle: Time variable, missing values and autocorrelation
+    ns: tsfamily
+    category: analyses
+  - name: tsunit
+    title: Unit Root and Stationarity Tests
+    menuGroup: TimeSeries
+    menuSubgroup: Preliminary
+    menuTitle: Unit Root Tests
+    menuSubtitle: ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews
+    ns: tsfamily
+    category: analyses
+  - name: tsreg
+    title: Time Series Regression
+    menuGroup: TimeSeries
+    menuSubgroup: Single Equation
+    menuTitle: Time Series Regression
+    menuSubtitle: Distributed lags, ADL and Newey-West errors
+    ns: tsfamily
+    category: analyses
+  - name: tsits
+    title: Interrupted Time Series
+    menuGroup: TimeSeries
+    menuSubgroup: Policy Evaluation
+    menuTitle: Interrupted Time Series
+    menuSubtitle: Segmented regression with an optional control series
+    ns: tsfamily
+    category: analyses
+  - name: tsvar
+    title: Vector Autoregression
+    menuGroup: TimeSeries
+    menuSubgroup: Multiple Equations
+    menuTitle: Vector Autoregression
+    menuSubtitle: Lag order, Granger causality, impulse responses
+    ns: tsfamily
+    category: analyses
+  - name: tscoint
+    title: Cointegration and Error Correction
+    menuGroup: TimeSeries
+    menuSubgroup: Multiple Equations
+    menuTitle: Cointegration
+    menuSubtitle: Engle-Granger, Johansen and VECM, ARDL bounds
+    ns: tsfamily
+    category: analyses
+menuIcons:
+  TimeSeries: icons/tsfamily.svg
+usesNative: true
+minApp: 1.0.8
+
+...

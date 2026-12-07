@@ -1,0 +1,1306 @@
+{
+    "code": "ja",
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "lang": "ja",
+                "plural_forms": "nplurals=2; plural=(n!=1);"
+            },
+            "1%": [
+                "1%"
+            ],
+            "10%": [
+                "10%"
+            ],
+            "200 periods; x is a random walk and y = 1 + 2x + stationary noise.": [
+                "200期間。xはランダムウォーク、y = 1 + 2x + 定常ノイズ。"
+            ],
+            "5%": [
+                "5%"
+            ],
+            "96 months with a level change of -5 and a slope change of 0.2 from observation 61.": [
+                "96か月。61番目の観測から水準が-5、傾きが0.2変化します。"
+            ],
+            "ACF": [
+                "ACF"
+            ],
+            "ACF and PACF plot": [
+                "ACF・PACFプロット"
+            ],
+            "ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews": [
+                "ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews"
+            ],
+            "Adjusted R²": [
+                "調整済みR²"
+            ],
+            "After": [
+                "介入後"
+            ],
+            "AIC": [
+                "AIC"
+            ],
+            "Also test the first difference": [
+                "1階差も検定する"
+            ],
+            "Annual": [
+                "年次"
+            ],
+            "Annual US series, 1860-1988 (extended Nelson-Plosser data, urca package). All series except interest are natural logarithms. Time variable year.": [
+                "米国の年次系列、1860～1988年（拡張Nelson-Plosserデータ、urcaパッケージ）。interest以外は自然対数です。時間変数はyear。"
+            ],
+            "AR(1) ρ": [
+                "AR(1) ρ"
+            ],
+            "AR(1), Prais-Winsten": [
+                "AR(1)、Prais-Winsten"
+            ],
+            "ARDL bounds test": [
+                "ARDLバウンズ検定"
+            ],
+            "ARDL Bounds Test": [
+                "ARDLバウンズ検定"
+            ],
+            "ARDL Error Correction Form": [
+                "ARDLの誤差修正表示"
+            ],
+            "ARDL lag order": [
+                "ARDLのラグ次数"
+            ],
+            "ARDL Long-Run Coefficients": [
+                "ARDLの長期係数"
+            ],
+            "Augmented Dickey-Fuller": [
+                "拡張Dickey-Fuller（ADF）"
+            ],
+            "Autocorrelation": [
+                "自己相関"
+            ],
+            "Autocorrelation and Partial Autocorrelation": [
+                "自己相関と偏自己相関"
+            ],
+            "Autocorrelation table": [
+                "自己相関の表"
+            ],
+            "Autocorrelations": [
+                "自己相関係数"
+            ],
+            "Automatic": [
+                "自動"
+            ],
+            "Bandwidth for PP and KPSS (0 = automatic)": [
+                "PPとKPSSのバンド幅（0 = 自動）"
+            ],
+            "Before": [
+                "介入前"
+            ],
+            "BIC": [
+                "BIC"
+            ],
+            "Bootstrap intervals": [
+                "ブートストラップ区間"
+            ],
+            "Bootstrap replications": [
+                "ブートストラップ回数"
+            ],
+            "Bounds test case": [
+                "バウンズ検定のケース"
+            ],
+            "Break": [
+                "変化点"
+            ],
+            "Breusch-Godfrey χ²": [
+                "Breusch-Godfrey χ²"
+            ],
+            "Canadian labour market": [
+                "カナダの労働市場"
+            ],
+            "Classical": [
+                "通常"
+            ],
+            "Coefficients": [
+                "係数"
+            ],
+            "Cointegrating rank (0 = from the trace test)": [
+                "共和分ランク（0 = トレース検定で決定）"
+            ],
+            "Cointegrating regression": [
+                "共和分回帰の確定項"
+            ],
+            "Cointegrating Relations": [
+                "共和分関係"
+            ],
+            "Cointegrating Vectors (β)": [
+                "共和分ベクトル（β）"
+            ],
+            "Cointegration": [
+                "共和分"
+            ],
+            "Cointegration and Error Correction": [
+                "共和分と誤差修正"
+            ],
+            "Confidence level": [
+                "信頼水準"
+            ],
+            "Confidence level (%)": [
+                "信頼水準（%）"
+            ],
+            "Constant": [
+                "定数項"
+            ],
+            "Constant and trend": [
+                "定数項とトレンド"
+            ],
+            "Control series (optional)": [
+                "対照系列（任意）"
+            ],
+            "Control Series (Optional)": [
+                "対照系列（任意）"
+            ],
+            "Critical Values": [
+                "臨界値"
+            ],
+            "Cumulative responses": [
+                "累積応答"
+            ],
+            "CUSUM plot": [
+                "CUSUMプロット"
+            ],
+            "Daily (trading days)": [
+                "日次（営業日）"
+            ],
+            "Daily closing prices 1991-1998 (business days). Time variable day (running number).": [
+                "日次の終値、1991～1998年（営業日）。時間変数はday（通し番号）。"
+            ],
+            "Danish money demand": [
+                "デンマークの貨幣需要"
+            ],
+            "Dependent variable": [
+                "被説明変数"
+            ],
+            "Dependent Variable": [
+                "被説明変数"
+            ],
+            "Deterministic terms": [
+                "確定項"
+            ],
+            "df": [
+                "df"
+            ],
+            "DF-GLS": [
+                "DF-GLS"
+            ],
+            "df1": [
+                "df1"
+            ],
+            "df2": [
+                "df2"
+            ],
+            "Diagnostics": [
+                "診断"
+            ],
+            "Distributed lags, ADL and Newey-West errors": [
+                "分布ラグ・ADL・Newey-West標準誤差"
+            ],
+            "Durbin-Watson": [
+                "Durbin-Watson"
+            ],
+            "Econometric time series analysis: series checks, unit root tests, time series regression, vector autoregression, cointegration and interrupted time series.": [
+                "計量時系列分析：系列の確認、単位根検定、時系列回帰、ベクトル自己回帰、共和分、中断時系列分析。"
+            ],
+            "Effect": [
+                "効果"
+            ],
+            "Effect after this many periods": [
+                "この期間数後の効果"
+            ],
+            "Effect of the Intervention": [
+                "介入の効果"
+            ],
+            "Eigenvalue": [
+                "固有値"
+            ],
+            "Endogenous Series": [
+                "内生系列"
+            ],
+            "Endogenous series (their order is the Cholesky order)": [
+                "内生系列（並び順がコレスキー順序）"
+            ],
+            "Engle-Granger": [
+                "Engle-Granger"
+            ],
+            "Engle-Granger Cointegrating Regression": [
+                "Engle-Grangerの共和分回帰"
+            ],
+            "Engle-Granger test": [
+                "Engle-Granger検定"
+            ],
+            "Engle-Granger Test (ADF on the Residuals)": [
+                "Engle-Granger検定（残差のADF検定）"
+            ],
+            "Engle-Granger, Johansen and VECM, ARDL bounds": [
+                "Engle-Granger・JohansenとVECM・ARDLバウンズ検定"
+            ],
+            "Equation": [
+                "方程式"
+            ],
+            "Equations": [
+                "各方程式"
+            ],
+            "Error Correction Equations": [
+                "誤差修正方程式"
+            ],
+            "Error correction form": [
+                "誤差修正表示"
+            ],
+            "Errors": [
+                "誤差"
+            ],
+            "Estimate": [
+                "推定値"
+            ],
+            "Estimates and Tests": [
+                "推定値と検定"
+            ],
+            "European stock indices": [
+                "欧州の株価指数"
+            ],
+            "Excluded": [
+                "除外した変数"
+            ],
+            "Exogenous variables": [
+                "外生変数"
+            ],
+            "Exogenous Variables": [
+                "外生変数"
+            ],
+            "First Difference": [
+                "1階差"
+            ],
+            "First differences": [
+                "1階差"
+            ],
+            "First Period": [
+                "最初の期間"
+            ],
+            "First period of the intervention": [
+                "介入の最初の期間"
+            ],
+            "First Time": [
+                "最初の時点"
+            ],
+            "Fitted values": [
+                "予測値"
+            ],
+            "Fixed": [
+                "固定"
+            ],
+            "Forecast Error Variance Decomposition": [
+                "予測誤差の分散分解"
+            ],
+            "Form": [
+                "形"
+            ],
+            "FPE": [
+                "FPE"
+            ],
+            "Frequency": [
+                "頻度"
+            ],
+            "Generalised": [
+                "一般化"
+            ],
+            "Granger causality": [
+                "グレンジャー因果性"
+            ],
+            "Granger Causality": [
+                "グレンジャー因果性"
+            ],
+            "H0": [
+                "H0"
+            ],
+            "Heteroskedasticity-robust (HC1)": [
+                "不均一分散に頑健（HC1）"
+            ],
+            "Horizon": [
+                "予測期間"
+            ],
+            "HQIC": [
+                "HQIC"
+            ],
+            "I(0)": [
+                "I(0)"
+            ],
+            "I(1)": [
+                "I(1)"
+            ],
+            "II. Restricted constant": [
+                "II．制約付き定数項"
+            ],
+            "III. Unrestricted constant": [
+                "III．制約なし定数項"
+            ],
+            "Impulse": [
+                "ショック"
+            ],
+            "Impulse response plot": [
+                "インパルス応答のプロット"
+            ],
+            "Impulse response table": [
+                "インパルス応答の表"
+            ],
+            "Impulse responses": [
+                "インパルス応答の種類"
+            ],
+            "Impulse Responses": [
+                "インパルス応答"
+            ],
+            "Independent": [
+                "独立"
+            ],
+            "Inference": [
+                "推測"
+            ],
+            "Intercept": [
+                "切片"
+            ],
+            "Intercept and trend": [
+                "切片とトレンド"
+            ],
+            "Interrupted Time Series": [
+                "中断時系列分析"
+            ],
+            "IV. Restricted trend": [
+                "IV．制約付きトレンド"
+            ],
+            "Johansen and VECM": [
+                "JohansenとVECM"
+            ],
+            "Johansen rank tests": [
+                "Johansenのランク検定"
+            ],
+            "Johansen Tests of the Cointegrating Rank": [
+                "Johansenの共和分ランク検定"
+            ],
+            "KPSS": [
+                "KPSS"
+            ],
+            "Lag": [
+                "ラグ"
+            ],
+            "Lag order": [
+                "ラグ次数"
+            ],
+            "Lag Order Selection": [
+                "ラグ次数の選択"
+            ],
+            "Lag order statistics": [
+                "ラグ次数の選択統計量"
+            ],
+            "Lag order, Granger causality, impulse responses": [
+                "ラグ次数・グレンジャー因果性・インパルス応答"
+            ],
+            "Lag selection": [
+                "ラグ選択"
+            ],
+            "Lagrange Multiplier Test of Residual Autocorrelation": [
+                "残差自己相関のLM検定"
+            ],
+            "Lags": [
+                "ラグ"
+            ],
+            "Lags and Bandwidth": [
+                "ラグとバンド幅"
+            ],
+            "Lags of each regressor": [
+                "各説明変数のラグ"
+            ],
+            "Lags of the autocorrelation and ARCH tests": [
+                "自己相関検定とARCH検定のラグ数"
+            ],
+            "Lags of the autocorrelation test": [
+                "自己相関検定のラグ数"
+            ],
+            "Lags of the dependent variable": [
+                "被説明変数のラグ"
+            ],
+            "Lags of the regressors": [
+                "説明変数のラグ"
+            ],
+            "Lags of the residual test": [
+                "残差検定のラグ"
+            ],
+            "Lags of the test": [
+                "検定のラグ数"
+            ],
+            "Lags of the tests": [
+                "検定のラグ数"
+            ],
+            "Lags of the VAR in levels": [
+                "水準VARのラグ数"
+            ],
+            "Lags shown (0 = automatic)": [
+                "表示するラグ数（0 = 自動）"
+            ],
+            "Last Period": [
+                "最後の期間"
+            ],
+            "Last Time": [
+                "最後の時点"
+            ],
+            "Level": [
+                "水準"
+            ],
+            "Level change": [
+                "水準の変化"
+            ],
+            "Linear trend": [
+                "線形トレンド"
+            ],
+            "Ljung-Box lags (0 = automatic)": [
+                "Ljung-Boxのラグ数（0 = 自動）"
+            ],
+            "Ljung-Box Test of No Autocorrelation": [
+                "Ljung-Box検定（自己相関なし）"
+            ],
+            "Log-Likelihood": [
+                "対数尤度"
+            ],
+            "Long-run multipliers": [
+                "長期乗数"
+            ],
+            "Long-Run Multipliers": [
+                "長期乗数"
+            ],
+            "Lower": [
+                "下限"
+            ],
+            "LR": [
+                "LR"
+            ],
+            "Maximum": [
+                "最大値"
+            ],
+            "Maximum Eigenvalue": [
+                "最大固有値"
+            ],
+            "Maximum lag": [
+                "最大ラグ"
+            ],
+            "Maximum lag (0 = automatic)": [
+                "最大ラグ（0 = 自動）"
+            ],
+            "Maximum lag for the selection (0 = automatic)": [
+                "選択に使う最大ラグ（0 = 自動）"
+            ],
+            "Mean": [
+                "平均"
+            ],
+            "Minimum": [
+                "最小値"
+            ],
+            "Missing Inside": [
+                "内部の欠測"
+            ],
+            "Missing Periods and Values": [
+                "欠けている期間と値"
+            ],
+            "Model": [
+                "モデル"
+            ],
+            "Modulus": [
+                "絶対値"
+            ],
+            "Monthly": [
+                "月次"
+            ],
+            "Monthly data, 1969-1984. Time variable month; law = 1 once seat belts were compulsory.": [
+                "月次データ、1969～1984年。時間変数はmonth。lawはシートベルト着用義務化後に1。"
+            ],
+            "Multiple Equations": [
+                "多変量モデル"
+            ],
+            "Natural logarithm": [
+                "自然対数"
+            ],
+            "Nelson and Plosser macroeconomic series": [
+                "Nelson-Plosserのマクロ経済系列"
+            ],
+            "Newey-West (HAC)": [
+                "Newey-West（HAC）"
+            ],
+            "Newey-West lags (0 = automatic)": [
+                "Newey-Westのラグ数（0 = 自動）"
+            ],
+            "None": [
+                "なし"
+            ],
+            "Number of lags": [
+                "ラグ数"
+            ],
+            "Observed, Fitted and Counterfactual": [
+                "観測値・予測値・反事実"
+            ],
+            "Ordinary differences": [
+                "通常の階差の回数"
+            ],
+            "Orthogonalised (Cholesky)": [
+                "直交化（コレスキー）"
+            ],
+            "Other": [
+                "その他"
+            ],
+            "Outcome series": [
+                "結果系列"
+            ],
+            "Outcome Series": [
+                "結果系列"
+            ],
+            "PACF": [
+                "PACF"
+            ],
+            "Period": [
+                "期間"
+            ],
+            "Phillips-Perron": [
+                "Phillips-Perron"
+            ],
+            "Plot of the cointegrating relations": [
+                "共和分関係のプロット"
+            ],
+            "Plots": [
+                "プロット"
+            ],
+            "Points to": [
+                "示唆"
+            ],
+            "Policy Evaluation": [
+                "政策評価"
+            ],
+            "Preliminary": [
+                "事前の確認"
+            ],
+            "Problem": [
+                "問題"
+            ],
+            "Quarterly": [
+                "四半期"
+            ],
+            "Quarterly Danish data, 1974Q1-1987Q3 (urca package). Time variable quarter.": [
+                "デンマークの四半期データ、1974Q1～1987Q3（urcaパッケージ）。時間変数はquarter。"
+            ],
+            "Quarterly data 1980Q1-2000Q4 (vars package). e employment, prod labour productivity, rw real wage, U unemployment rate.": [
+                "四半期データ、1980Q1～2000Q4（varsパッケージ）。e：雇用、prod：労働生産性、rw：実質賃金、U：失業率。"
+            ],
+            "R²": [
+                "R²"
+            ],
+            "Random seed": [
+                "乱数の種"
+            ],
+            "Rank": [
+                "ランク"
+            ],
+            "Rank (0 = from the trace test)": [
+                "ランク（0 = トレース検定で決定）"
+            ],
+            "Recursive CUSUM": [
+                "逐次CUSUM"
+            ],
+            "Regressors": [
+                "説明変数"
+            ],
+            "Report the effect after this many periods": [
+                "この期間数後の効果を報告する"
+            ],
+            "Residual autocorrelation": [
+                "残差の自己相関"
+            ],
+            "Residual diagnostics": [
+                "残差診断"
+            ],
+            "Residual Diagnostics": [
+                "残差診断"
+            ],
+            "Residual SD": [
+                "残差の標準偏差"
+            ],
+            "Residuals": [
+                "残差"
+            ],
+            "Response": [
+                "応答"
+            ],
+            "Restricted constant": [
+                "制約付き定数項"
+            ],
+            "Restricted trend": [
+                "制約付きトレンド"
+            ],
+            "Result at 5%": [
+                "5%水準の判定"
+            ],
+            "RMSE": [
+                "RMSE"
+            ],
+            "Road casualties and the seat belt law (UK)": [
+                "道路交通の死傷者とシートベルト法（英国）"
+            ],
+            "Root": [
+                "根"
+            ],
+            "Save": [
+                "保存"
+            ],
+            "SBIC": [
+                "SBIC"
+            ],
+            "SD": [
+                "標準偏差"
+            ],
+            "SE": [
+                "標準誤差"
+            ],
+            "Seasonal difference": [
+                "季節階差"
+            ],
+            "Seasonal dummies": [
+                "季節ダミー"
+            ],
+            "Segmented Regression": [
+                "区分回帰"
+            ],
+            "Segmented regression with an optional control series": [
+                "区分回帰（対照系列も指定可）"
+            ],
+            "Series": [
+                "系列"
+            ],
+            "Series (the first one is the dependent variable)": [
+                "系列（最初が被説明変数）"
+            ],
+            "Series Check": [
+                "系列の確認"
+            ],
+            "Series Check and Description": [
+                "系列の確認と記述"
+            ],
+            "Series Overview": [
+                "系列の概要"
+            ],
+            "Series plot": [
+                "系列プロット"
+            ],
+            "Series plot with counterfactual": [
+                "反事実を含むプロット"
+            ],
+            "Simulated cointegrated series": [
+                "共和分系列の模擬データ"
+            ],
+            "Simulated interrupted time series": [
+                "中断時系列の模擬データ"
+            ],
+            "Single Equation": [
+                "単一方程式"
+            ],
+            "Slope change": [
+                "傾きの変化"
+            ],
+            "Stability": [
+                "安定性"
+            ],
+            "Stability (Companion Matrix Eigenvalues)": [
+                "安定性（同伴行列の固有値）"
+            ],
+            "Standard errors": [
+                "標準誤差"
+            ],
+            "Statistic": [
+                "統計量"
+            ],
+            "Summary": [
+                "要約"
+            ],
+            "Term": [
+                "項"
+            ],
+            "Test": [
+                "検定"
+            ],
+            "Test up to lag": [
+                "検定する最大ラグ"
+            ],
+            "Tests": [
+                "検定"
+            ],
+            "Time Index": [
+                "時間インデックス"
+            ],
+            "Time Series Family": [
+                "時系列分析ファミリー"
+            ],
+            "Time Series Regression": [
+                "時系列回帰"
+            ],
+            "Time Variable": [
+                "時間変数"
+            ],
+            "Time variable (optional)": [
+                "時間変数（任意）"
+            ],
+            "Time variable, missing values and autocorrelation": [
+                "時間変数・欠測・自己相関"
+            ],
+            "TimeSeries": [
+                "時系列"
+            ],
+            "Trace": [
+                "トレース"
+            ],
+            "Transformation": [
+                "変換"
+            ],
+            "Trend": [
+                "トレンド"
+            ],
+            "Trimming": [
+                "端の除外割合"
+            ],
+            "Unit Root and Stationarity Tests": [
+                "単位根検定と定常性検定"
+            ],
+            "Unit Root Tests": [
+                "単位根検定"
+            ],
+            "Unrestricted constant": [
+                "制約なし定数項"
+            ],
+            "Upper": [
+                "上限"
+            ],
+            "V. Unrestricted trend": [
+                "V．制約なしトレンド"
+            ],
+            "Value": [
+                "値"
+            ],
+            "Values": [
+                "値の数"
+            ],
+            "Variable": [
+                "変数"
+            ],
+            "Variance Decomposition": [
+                "分散分解"
+            ],
+            "Variance decomposition plot": [
+                "分散分解のプロット"
+            ],
+            "Variance decomposition table": [
+                "分散分解の表"
+            ],
+            "Vector Autoregression": [
+                "ベクトル自己回帰（VAR）"
+            ],
+            "Vector error correction model": [
+                "ベクトル誤差修正モデル"
+            ],
+            "Weekly": [
+                "週次"
+            ],
+            "When": [
+                "時点"
+            ],
+            "Zivot-Andrews": [
+                "Zivot-Andrews"
+            ],
+            "Zivot-Andrews break in": [
+                "Zivot-Andrewsの変化点"
+            ],
+            "Zivot-Andrews trimming": [
+                "Zivot-Andrewsの端の除外割合"
+            ],
+            "Error correction %s": [
+                "誤差修正項%s"
+            ],
+            "Season %s": [
+                "季節%s"
+            ],
+            "%1$s (lag %2$s)": [
+                "%1$s（ラグ%2$s）"
+            ],
+            "No time variable: the rows are taken as consecutive periods in their current order.": [
+                "時間変数がないため、現在の行の順を連続する期間とみなします。"
+            ],
+            "The rows were not in time order; they were sorted by the time variable for the analysis (the data set is unchanged).": [
+                "行が時間順ではなかったため、分析では時間変数で並べ替えました（データは変更していません）。"
+            ],
+            "The observations are treated as one sequence; calendar gaps are not checked for this frequency.": [
+                "観測を1本の系列とみなします。この頻度では暦上の空きを確認しません。"
+            ],
+            "%s%% Confidence Interval": [
+                "%s%% 信頼区間"
+            ],
+            "Seasonal dummies need quarterly, monthly, weekly or daily data (set the frequency).": [
+                "季節ダミーには四半期・月次・週次・日次のデータが必要です（頻度を指定してください）。"
+            ],
+            "The Engle-Granger test allows at most 5 regressors.": [
+                "Engle-Granger検定の説明変数は5個までです。"
+            ],
+            "The VECM needs at least one lag in levels.": [
+                "VECMには水準で1以上のラグが必要です。"
+            ],
+            "Too few observations for this number of series and lags.": [
+                "この系列数とラグ数には観測が少なすぎます。"
+            ],
+            "The levels of the series are collinear.": [
+                "系列の水準が共線です。"
+            ],
+            "The cointegrating rank must be between 1 and %d.": [
+                "共和分ランクは1から%dの間にしてください。"
+            ],
+            "Too many lag combinations (%d). Reduce the maximum lag.": [
+                "ラグの組み合わせが多すぎます（%d）。最大ラグを小さくしてください。"
+            ],
+            "Too few observations for a maximum lag of %d.": [
+                "最大ラグ%dには観測が少なすぎます。"
+            ],
+            "Too few observations (%d) for %d coefficients.": [
+                "%2$d個の係数に対して観測（%1$d）が少なすぎます。"
+            ],
+            "The estimated autocorrelation of the errors is outside (-1, 1); the series may have a unit root.": [
+                "誤差の自己相関の推定値が(-1, 1)の外です。系列に単位根がある可能性があります。"
+            ],
+            "The time variable mixes formats: '%s' does not look like '%s'.": [
+                "時間変数の形式が混在しています：'%s'は'%s'と形式が異なります。"
+            ],
+            "Decimal time values such as '%s' are not supported. Use labels like 2020-01, 2020Q1 or 2020-01-31.": [
+                "'%s'のような小数の時間値は使えません。2020-01、2020Q1、2020-01-31のような表記にしてください。"
+            ],
+            "The time value '%s' is not recognised. Supported: 2020, 2020-01, 2020M01, 2020Q1, 2020-01-31, 2020/1/31.": [
+                "時間値'%s'を認識できません。使える形式：2020、2020-01、2020M01、2020Q1、2020-01-31、2020/1/31。"
+            ],
+            "The frequency '%s' does not fit time values like '%s'. Choose Automatic.": [
+                "頻度'%s'は'%s'のような時間値に合いません。「自動」を選んでください。"
+            ],
+            "'%s' is not a valid time value.": [
+                "'%s'は正しい時間値ではありません。"
+            ],
+            "'%s' is not a valid date.": [
+                "'%s'は正しい日付ではありません。"
+            ],
+            "The series have no values.": [
+                "系列に値がありません。"
+            ],
+            "The time variable is empty in row %d although the series have values there.": [
+                "%d行目は系列に値がありますが、時間変数が空です。"
+            ],
+            "The time variable has no values.": [
+                "時間変数に値がありません。"
+            ],
+            "The time period '%s' occurs more than once. Each period may appear only once (panel data are not supported).": [
+                "期間'%s'が複数回あります。各期間は1回だけにしてください（パネルデータには対応していません）。"
+            ],
+            "The time values are not evenly spaced. Set the frequency to Other.": [
+                "時間値の間隔が一定ではありません。頻度を「その他」にしてください。"
+            ],
+            "Periods are missing from the data: %d after '%s'. Add the rows or check the frequency.": [
+                "データに欠けた期間があります：'%2$s'の後に%1$d期間。行を追加するか頻度を確認してください。"
+            ],
+            "'%s' has %d missing value(s) inside the series, the first at '%s'. They cannot be skipped without changing the lags.": [
+                "'%s'の系列内部に欠測値が%d個あります（最初は'%s'）。読み飛ばすとラグが変わるため続行できません。"
+            ],
+            "The variables have no period in common.": [
+                "変数に共通の期間がありません。"
+            ],
+            "The logarithm needs positive values; '%s' has values of zero or less.": [
+                "対数には正の値が必要です。'%s'には0以下の値があります。"
+            ],
+            "'%s' is too short for the requested differences.": [
+                "'%s'は指定した階差をとるには短すぎます。"
+            ],
+            "A seasonal difference needs quarterly, monthly, weekly or daily data (set the frequency).": [
+                "季節階差には四半期・月次・週次・日次のデータが必要です（頻度を指定してください）。"
+            ],
+            "The regression is singular: a variable is constant or repeats other variables.": [
+                "回帰が特異です。定数の変数か、他の変数と重複する変数があります。"
+            ],
+            "Too few observations for %d lag(s).": [
+                "ラグ%dには観測が少なすぎます。"
+            ],
+            "DF-GLS needs a constant or a trend.": [
+                "DF-GLSには定数項かトレンドが必要です。"
+            ],
+            "Too few observations for the Phillips-Perron test.": [
+                "Phillips-Perron検定には観測が少なすぎます。"
+            ],
+            "KPSS needs a constant or a trend.": [
+                "KPSSには定数項かトレンドが必要です。"
+            ],
+            "Too few observations for the Zivot-Andrews test.": [
+                "Zivot-Andrews検定には観測が少なすぎます。"
+            ],
+            "Too few observations (%d) for %d coefficients in each equation.": [
+                "各式の%2$d個の係数に対して観測（%1$d）が少なすぎます。"
+            ],
+            "The regressors of the VAR are collinear: check for constant or duplicated series.": [
+                "VARの説明変数が共線です。定数の系列や重複した系列がないか確認してください。"
+            ],
+            "The residual covariance matrix is singular: some series are exact combinations of others.": [
+                "残差共分散行列が特異です。他の系列の完全な線形結合になっている系列があります。"
+            ],
+            "F (levels jointly zero)": [
+                "F（水準項が同時にゼロ）"
+            ],
+            "t (adjustment zero)": [
+                "t（調整係数がゼロ）"
+            ],
+            "At most 8 series.": [
+                "系列は8個までです。"
+            ],
+            "Cointegration analysis needs at least 30 observations.": [
+                "共和分分析には30観測以上必要です。"
+            ],
+            "These methods assume series that are I(1) (ARDL: I(0) or I(1), never I(2)): check them with the unit root tests.": [
+                "これらの方法は系列がI(1)であること（ARDLはI(0)かI(1)で、I(2)は不可）を前提とします。単位根検定で確認してください。"
+            ],
+            "The Engle-Granger test allows at most 6 series and was left out.": [
+                "Engle-Granger検定は6系列までのため省きました。"
+            ],
+            "Dependent variable: %s. The usual standard errors are not valid in this regression and are not shown.": [
+                "被説明変数：%s。この回帰では通常の標準誤差が無効なため表示しません。"
+            ],
+            "H0: no cointegration. Critical values and p of MacKinnon for cointegration tests.": [
+                "帰無仮説：共和分なし。臨界値とp値は共和分検定用のMacKinnonの値です。"
+            ],
+            "Engle-Granger residual": [
+                "Engle-Grangerの残差"
+            ],
+            "H0 in each row: at most this many cointegrating relations. The sequential trace test at 5%% gives rank %d. %d observations, VAR(%d) in levels.": [
+                "各行の帰無仮説：共和分関係は多くてもこの数。5%%水準の逐次トレース検定によるランクは%dです。%d観測、水準VAR(%d)。"
+            ],
+            "The trace test finds no cointegration, so no error correction model is estimated. A VAR in first differences fits this case.": [
+                "トレース検定では共和分が見られないため、誤差修正モデルは推定しません。この場合は1階差のVARが適しています。"
+            ],
+            "The cointegrating rank must be below the number of series (%d).": [
+                "共和分ランクは系列数（%d）より小さくしてください。"
+            ],
+            "The trace test indicates full rank: the series look stationary in levels, and no error correction model is estimated.": [
+                "トレース検定はフルランクを示しています。系列は水準で定常とみられるため、誤差修正モデルは推定しません。"
+            ],
+            "Relation %d": [
+                "関係%d"
+            ],
+            "Normalisation: the first %d series have coefficient one or zero. Each relation is the sum of coefficient times term and is stationary.": [
+                "正規化：最初の%d系列の係数を1または0にしています。各関係は係数と項の積の和で、定常です。"
+            ],
+            "The model imposes %d unit root(s); the largest other modulus of the companion matrix is %.3f.": [
+                "モデルは%d個の単位根を課しています。その他の同伴行列の固有値の絶対値の最大は%.3fです。"
+            ],
+            "The error correction model is not stable beyond the imposed unit roots: check the rank and the lags.": [
+                "誤差修正モデルは、課した単位根以外でも安定ではありません。ランクとラグを確認してください。"
+            ],
+            "Johansen relation %d": [
+                "Johansenの共和分関係%d"
+            ],
+            "Level relationship": [
+                "レベル関係あり"
+            ],
+            "No level relationship": [
+                "レベル関係なし"
+            ],
+            "Inconclusive": [
+                "判定できない"
+            ],
+            "ARDL(%s), dependent variable %s, %d observations from %s. Asymptotic critical values simulated after Pesaran, Shin and Smith.": [
+                "ARDL(%s)、被説明変数%s、%d観測（%sから）。臨界値はPesaran, Shin and Smithの設計でシミュレーションした漸近値です。"
+            ],
+            "Critical values are tabulated for at most 6 regressors.": [
+                "臨界値の表は説明変数6個までです。"
+            ],
+            "Adjustment coefficient: %.4f (SE %.4f). The long-run coefficients are meaningful only if there is a level relationship.": [
+                "調整係数：%.4f（標準誤差%.4f）。長期係数はレベル関係がある場合にのみ意味を持ちます。"
+            ],
+            "Dependent variable: first difference of %s. The t value of the lagged level has the bounds distribution, not the usual one.": [
+                "被説明変数：%sの1階差。水準ラグのt値は通常の分布ではなくバウンズ検定の分布に従います。"
+            ],
+            "The ARDL adjustment coefficient is not negative: the model does not return to a long-run relation.": [
+                "ARDLの調整係数が負ではありません。モデルは長期関係に戻りません。"
+            ],
+            "The ARDL residuals are autocorrelated, which invalidates the bounds test: use more lags.": [
+                "ARDLの残差に自己相関があり、バウンズ検定が無効になります。ラグを増やしてください。"
+            ],
+            "Time": [
+                "時間"
+            ],
+            "First period": [
+                "最初の期間"
+            ],
+            "Last period": [
+                "最後の期間"
+            ],
+            "Periods in the data": [
+                "データの期間数"
+            ],
+            "Missing periods": [
+                "欠けている期間"
+            ],
+            "Not checked": [
+                "確認していません"
+            ],
+            "All series": [
+                "全系列"
+            ],
+            "%d period(s) absent between %s and %s": [
+                "%2$sと%3$sの間の%1$d期間がありません"
+            ],
+            "'%s' has no values.": [
+                "'%s'には値がありません。"
+            ],
+            "%d missing value(s), at %s%s": [
+                "欠測値%d個（%s%s）"
+            ],
+            "Periods or values are missing (see the table). Autocorrelations are not computed for the affected series, and the other time series analyses will not run on them.": [
+                "期間または値が欠けています（表を参照）。該当する系列の自己相関は計算せず、他の時系列分析もその系列では実行できません。"
+            ],
+            "Type the first period of the intervention (as written in the time variable, or the row number without one).": [
+                "介入の最初の期間を入力してください（時間変数と同じ表記。時間変数がない場合は行番号）。"
+            ],
+            "Select a level change, a slope change or both.": [
+                "水準の変化か傾きの変化、または両方を選んでください。"
+            ],
+            "The control series must differ from the outcome.": [
+                "対照系列には結果系列と別のものを指定してください。"
+            ],
+            "At least 3 periods are needed before and after the intervention (found %d and %d).": [
+                "介入の前後にそれぞれ3期間以上必要です（現在は%dと%d）。"
+            ],
+            "Difference": [
+                "差"
+            ],
+            "At the start": [
+                "開始時点"
+            ],
+            "After %d periods": [
+                "%d期間後"
+            ],
+            "At the end": [
+                "最終時点"
+            ],
+            "All periods after": [
+                "介入後の全期間"
+            ],
+            "The residuals are autocorrelated: standard errors for independent errors are not reliable.": [
+                "残差に自己相関があるため、独立を仮定した標準誤差は信頼できません。"
+            ],
+            "Standard errors for independent errors.": [
+                "誤差の独立を仮定した標準誤差です。"
+            ],
+            "Newey-West standard errors with %d lag(s).": [
+                "Newey-West標準誤差（ラグ%d）。"
+            ],
+            "Prais-Winsten estimates with AR(1) errors.": [
+                "AR(1)誤差のPrais-Winsten推定値です。"
+            ],
+            "Time counts the periods from 1; the intervention starts at %s (period %d). Slope change counts from 0 at that period.": [
+                "時間は期間を1から数えます。介入は%s（%d番目の期間）に始まります。傾きの変化はその期間を0として数えます。"
+            ],
+            "Difference is the outcome minus the control series; its level and slope changes are the controlled estimates.": [
+                "「差」は結果系列から対照系列を引いたもので、その水準と傾きの変化が対照を考慮した推定値です。"
+            ],
+            "The data end before %d periods after the start.": [
+                "データは開始から%d期間後より前で終わっています。"
+            ],
+            "The change is an effect of the intervention only if nothing else changed at that time and the earlier trend would have continued.": [
+                "この変化を介入の効果とみなせるのは、同じ時期に他の変化がなく、以前の傾向が続いたはずである場合に限られます。"
+            ],
+            "'%s' is not a time value in the same format as the time variable (for example %s).": [
+                "'%s'は時間変数と同じ形式ではありません（例：%s）。"
+            ],
+            "'%s' is after the last period of the data (%s).": [
+                "'%s'はデータの最後の期間（%s）より後です。"
+            ],
+            "Solid: fitted. Dashed: counterfactual without the intervention.": [
+                "実線：予測値。破線：介入がない場合の反事実。"
+            ],
+            "Breusch-Godfrey (autocorrelation)": [
+                "Breusch-Godfrey（自己相関）"
+            ],
+            "No autocorrelation up to lag %d": [
+                "ラグ%dまで自己相関なし"
+            ],
+            "ARCH LM": [
+                "ARCH LM"
+            ],
+            "No ARCH effects up to lag %d": [
+                "ラグ%dまでARCH効果なし"
+            ],
+            "Breusch-Pagan (Koenker)": [
+                "Breusch-Pagan（Koenker）"
+            ],
+            "Constant error variance": [
+                "誤差分散が一定"
+            ],
+            "Jarque-Bera": [
+                "Jarque-Bera"
+            ],
+            "Normal errors": [
+                "誤差が正規分布"
+            ],
+            "The dependent variable cannot also be a regressor; use lags of the dependent variable instead.": [
+                "被説明変数を説明変数にはできません。被説明変数のラグを使ってください。"
+            ],
+            "Classical standard errors; they are too small when the errors are autocorrelated.": [
+                "通常の標準誤差です。誤差に自己相関があると過小になります。"
+            ],
+            "Heteroskedasticity-robust (HC1) standard errors; they do not allow for autocorrelation.": [
+                "不均一分散に頑健な（HC1）標準誤差です。自己相関には対応していません。"
+            ],
+            "Newey-West standard errors with %d lag(s), Bartlett weights and n/(n - k) adjustment.": [
+                "Newey-West標準誤差（ラグ%d、Bartlettウェイト、n/(n - k)調整）。"
+            ],
+            "Sum of the coefficients of the variable divided by one minus the sum of the lagged dependent variable; delta method.": [
+                "その変数の係数の和を、1から被説明変数のラグ係数の和を引いた値で割ったものです（デルタ法）。"
+            ],
+            "The coefficients of the lagged dependent variable sum to one or more: there is no stable long-run effect.": [
+                "被説明変数のラグ係数の和が1以上です。安定した長期効果はありません。"
+            ],
+            "The residuals are autocorrelated: consider Newey-West standard errors or more lags.": [
+                "残差に自己相関があります。Newey-West標準誤差かラグの追加を検討してください。"
+            ],
+            "With lags of the dependent variable, autocorrelated errors make the coefficients inconsistent: add lags.": [
+                "被説明変数のラグがあるモデルで誤差に自己相関があると、係数は一致性を失います。ラグを追加してください。"
+            ],
+            "Too few observations for the requested lags.": [
+                "指定したラグ数に対して観測が少なすぎます。"
+            ],
+            "CUSUM (5% bounds)": [
+                "CUSUM（5%境界）"
+            ],
+            "Select at least one test. DF-GLS, KPSS and Zivot-Andrews need a constant or a trend.": [
+                "検定を1つ以上選んでください。DF-GLS、KPSS、Zivot-Andrewsには定数項かトレンドが必要です。"
+            ],
+            "DF-GLS, KPSS and Zivot-Andrews are not defined without deterministic terms and were left out.": [
+                "DF-GLS、KPSS、Zivot-Andrewsは確定項なしでは定義されないため省きました。"
+            ],
+            "'%s' has %d values; unit root tests need at least 20.": [
+                "'%s'の値は%d個です。単位根検定には20個以上必要です。"
+            ],
+            "'%s' has no variation around a straight line; it cannot be tested.": [
+                "'%s'は直線のまわりに変動がないため検定できません。"
+            ],
+            "Stationarity not rejected": [
+                "定常性を棄却しない"
+            ],
+            "Stationarity rejected": [
+                "定常性を棄却"
+            ],
+            "Unit root rejected": [
+                "単位根を棄却"
+            ],
+            "Unit root not rejected": [
+                "単位根を棄却しない"
+            ],
+            "H0 of ADF, DF-GLS, Phillips-Perron and Zivot-Andrews: unit root. H0 of KPSS: stationarity.": [
+                "ADF、DF-GLS、Phillips-Perron、Zivot-Andrewsの帰無仮説は単位根、KPSSの帰無仮説は定常です。"
+            ],
+            "The first differences are tested with a constant only.": [
+                "1階差は定数項のみで検定しています。"
+            ],
+            "KPSS p-values are interpolated from four critical values and limited to the range 0.01 to 0.10.": [
+                "KPSSのp値は4つの臨界値から補間し、0.01～0.10の範囲に限っています。"
+            ],
+            "Zivot-Andrews always includes a trend; Break is the first period of the new regime. Its H0 has no break.": [
+                "Zivot-Andrewsは常にトレンドを含みます。変化点は新しい局面の最初の期間です。帰無仮説には構造変化がありません。"
+            ],
+            "I(0): every selected test points to stationarity in levels. I(1): every test points to a unit root in levels and to stationarity in first differences. Otherwise the tests disagree.": [
+                "I(0)：選んだすべての検定が水準で定常を示します。I(1)：すべての検定が水準で単位根、1階差で定常を示します。それ以外は検定結果が一致しません。"
+            ],
+            "Zivot-Andrews is not counted.": [
+                "Zivot-Andrewsは判定に含めていません。"
+            ],
+            "Stationary": [
+                "定常"
+            ],
+            "Unit root": [
+                "単位根"
+            ],
+            "Tests disagree": [
+                "検定結果が不一致"
+            ],
+            "I(2) or higher": [
+                "I(2)以上"
+            ],
+            "No clear answer": [
+                "判断できない"
+            ],
+            "First difference": [
+                "1階差"
+            ],
+            "ADF": [
+                "ADF"
+            ],
+            "Phillips-Perron Z(t)": [
+                "Phillips-Perron Z(t)"
+            ],
+            "Share due to a shock in": [
+                "各ショックの寄与割合"
+            ],
+            "At most 8 endogenous series.": [
+                "内生系列は8個までです。"
+            ],
+            "A variable cannot be both endogenous and exogenous.": [
+                "同じ変数を内生と外生の両方にはできません。"
+            ],
+            "The criterion chose no lags; a VAR(1) is estimated.": [
+                "選択基準はラグ0を選びました。VAR(1)を推定します。"
+            ],
+            "Smallest value at lag: FPE %d, AIC %d, HQIC %d, SBIC %d. All lags use the same %d observations.": [
+                "値が最小となるラグ：FPE %d、AIC %d、HQIC %d、SBIC %d。すべてのラグで同じ%d観測を使います。"
+            ],
+            "VAR(%d), estimated equation by equation from %s to %s. Standard errors and the residual covariance use T - m degrees of freedom.": [
+                "VAR(%d)を%sから%sまで方程式ごとに推定しました。標準誤差と残差共分散の自由度はT - mです。"
+            ],
+            "All moduli are below one: the VAR is stable.": [
+                "すべての絶対値が1未満です。VARは安定です。"
+            ],
+            "A modulus is one or more: the VAR is not stable.": [
+                "絶対値が1以上のものがあります。VARは安定ではありません。"
+            ],
+            "The VAR is not stable. Impulse responses and variance shares are unreliable: consider differences or the cointegration analysis.": [
+                "VARが安定ではありません。インパルス応答と分散分解は信頼できません。階差か共和分分析を検討してください。"
+            ],
+            "H0: no autocorrelation of the residuals at this lag.": [
+                "帰無仮説：このラグで残差に自己相関がない。"
+            ],
+            "The residuals are autocorrelated: consider more lags.": [
+                "残差に自己相関があります。ラグの追加を検討してください。"
+            ],
+            "All others": [
+                "他のすべて"
+            ],
+            "H0: the lags of the excluded variable do not help to predict the equation's variable. This is predictive causality only.": [
+                "帰無仮説：除外した変数のラグは、その式の変数の予測に役立たない。予測上の因果性を調べるものにすぎません。"
+            ],
+            "Cholesky order:": [
+                "コレスキー順序："
+            ],
+            "One standard deviation shocks, Cholesky order: %s.": [
+                "1標準偏差のショック。コレスキー順序：%s。"
+            ],
+            "Generalised responses to one standard deviation shocks; they do not depend on the order.": [
+                "1標準偏差のショックに対する一般化応答です。順序に依存しません。"
+            ],
+            "Shock:": [
+                "ショック："
+            ],
+            "Share of forecast error variance": [
+                "予測誤差分散に占める割合"
+            ],
+            "Shock": [
+                "ショック"
+            ]
+        }
+    }
+}

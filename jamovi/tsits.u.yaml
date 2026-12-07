@@ -1,0 +1,110 @@
+name: tsits
+title: Interrupted Time Series
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Outcome Series
+    children:
+    - type: VariablesListBox
+      name: dep
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Control Series (Optional)
+    children:
+    - type: VariablesListBox
+      name: control
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Time Variable
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+- type: LayoutBox
+  margin: large
+  children:
+  - type: ComboBox
+    name: freq
+  - type: TextBox
+    name: start
+    label: First period of the intervention
+    format: string
+- type: CollapseBox
+  label: Model
+  collapsed: false
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: level
+    - type: CheckBox
+      name: slope
+    - type: CheckBox
+      name: seasonal
+- type: CollapseBox
+  label: Inference
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: ComboBox
+      name: errors
+    - type: TextBox
+      name: hacLags
+      label: Newey-West lags (0 = automatic)
+      format: number
+      enable: (errors:hac)
+    - type: TextBox
+      name: ciWidth
+      label: Confidence level (%)
+      format: number
+    - type: TextBox
+      name: horizon
+      label: Effect after this many periods
+      format: number
+- type: CollapseBox
+  label: Diagnostics
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: diagnostics
+    - type: TextBox
+      name: testLags
+      label: Lags of the test
+      format: number
+      enable: (diagnostics)
+- type: CollapseBox
+  label: Plots
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: plot
+- type: CollapseBox
+  label: Save
+  collapsed: true
+  children:
+  - type: Output
+    name: resid
+  - type: Output
+    name: fitted

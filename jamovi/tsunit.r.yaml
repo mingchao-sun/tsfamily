@@ -1,0 +1,114 @@
+name: tsunit
+title: Unit Root and Stationarity Tests
+jrs: '1.1'
+items:
+- name: tests
+  title: Tests
+  type: Table
+  refs:
+  - tsfamily
+  - dickey1979
+  - ers1996
+  - phillips1988
+  - kpss1992
+  - za1992
+  - mackinnon1994
+  columns:
+  - name: series
+    title: Series
+    type: text
+    combineBelow: true
+  - name: form
+    title: Form
+    type: text
+    combineBelow: true
+  - name: test
+    title: Test
+    type: text
+  - name: stat
+    title: Statistic
+    type: number
+  - name: cv1
+    title: 1%
+    type: number
+    superTitle: Critical Values
+  - name: cv5
+    title: 5%
+    type: number
+    superTitle: Critical Values
+  - name: cv10
+    title: 10%
+    type: number
+    superTitle: Critical Values
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lags
+    title: Lags
+    type: integer
+  - name: n
+    title: N
+    type: integer
+  - name: brk
+    title: Break
+    type: text
+  - name: result
+    title: Result at 5%
+    type: text
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - det
+  - adf
+  - dfgls
+  - pp
+  - kpss
+  - za
+  - difference
+  - lagMethod
+  - lag
+  - maxLag
+  - bandwidth
+  - zaBreak
+  - zaTrim
+- name: summary
+  title: Summary
+  type: Table
+  rows: (series)
+  refs:
+  - tsfamily
+  columns:
+  - name: series
+    title: Series
+    type: text
+    content: ($key)
+  - name: level
+    title: Level
+    type: text
+  - name: diff
+    title: First Difference
+    type: text
+  - name: hint
+    title: Points to
+    type: text
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - det
+  - adf
+  - dfgls
+  - pp
+  - kpss
+  - za
+  - difference
+  - lagMethod
+  - lag
+  - maxLag
+  - bandwidth
+  - zaBreak
+  - zaTrim

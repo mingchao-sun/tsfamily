@@ -1,0 +1,116 @@
+name: tscoint
+title: Cointegration and Error Correction
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Series
+    children:
+    - type: VariablesListBox
+      name: series
+      isTarget: true
+  - type: TargetLayoutBox
+    label: Time Variable
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+- type: LayoutBox
+  margin: large
+  children:
+  - type: ComboBox
+    name: freq
+  - type: CheckBox
+    name: logs
+- type: CollapseBox
+  label: Engle-Granger
+  collapsed: false
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: eg
+    - type: ComboBox
+      name: egDet
+    - type: ComboBox
+      name: lagMethod
+    - type: TextBox
+      name: lag
+      label: Number of lags
+      format: number
+      enable: (lagMethod:fixed)
+- type: CollapseBox
+  label: Johansen and VECM
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: johansen
+    - type: TextBox
+      name: lags
+      label: Lags of the VAR in levels
+      format: number
+      enable: (johansen)
+    - type: ComboBox
+      name: joTrend
+    - type: CheckBox
+      name: vecm
+      enable: (johansen)
+    - type: TextBox
+      name: rank
+      label: Rank (0 = from the trace test)
+      format: number
+      enable: (vecm)
+- type: CollapseBox
+  label: ARDL Bounds Test
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: ardl
+    - type: ComboBox
+      name: ardlCase
+    - type: ComboBox
+      name: ardlLags
+    - type: TextBox
+      name: maxLag
+      label: Maximum lag
+      format: number
+      enable: (ardlLags:aic || ardlLags:bic)
+    - type: TextBox
+      name: ardlP
+      label: Lags of the dependent variable
+      format: number
+      enable: (ardlLags:fixed)
+    - type: TextBox
+      name: ardlQ
+      label: Lags of each regressor
+      format: number
+      enable: (ardlLags:fixed)
+    - type: CheckBox
+      name: ecTable
+      enable: (ardl)
+- type: CollapseBox
+  label: Plots
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: plot

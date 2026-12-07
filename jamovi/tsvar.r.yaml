@@ -1,0 +1,352 @@
+name: tsvar
+title: Vector Autoregression
+jrs: '1.1'
+items:
+- name: select
+  title: Lag Order Selection
+  type: Table
+  visible: (selectTable)
+  refs:
+  - tsfamily
+  - lutkepohl2005
+  columns:
+  - name: lag
+    title: Lag
+    type: integer
+  - name: ll
+    title: Log-Likelihood
+    type: number
+  - name: lr
+    title: LR
+    type: number
+  - name: df
+    title: df
+    type: integer
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: fpe
+    title: FPE
+    type: number
+  - name: aic
+    title: AIC
+    type: number
+  - name: hqic
+    title: HQIC
+    type: number
+  - name: sbic
+    title: SBIC
+    type: number
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - selectTable
+- name: equations
+  title: Equations
+  type: Table
+  refs:
+  - tsfamily
+  - lutkepohl2005
+  columns:
+  - name: eq
+    title: Equation
+    type: text
+  - name: n
+    title: N
+    type: integer
+  - name: k
+    title: Coefficients
+    type: integer
+  - name: rmse
+    title: RMSE
+    type: number
+  - name: r2
+    title: R²
+    type: number
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+- name: coef
+  title: Coefficients
+  type: Table
+  visible: (coefTable)
+  refs:
+  - tsfamily
+  columns:
+  - name: eq
+    title: Equation
+    type: text
+    combineBelow: true
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - coefTable
+- name: stab
+  title: Stability (Companion Matrix Eigenvalues)
+  type: Table
+  visible: (stability)
+  refs:
+  - tsfamily
+  columns:
+  - name: i
+    title: Root
+    type: integer
+  - name: modulus
+    title: Modulus
+    type: number
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - stability
+- name: lm
+  title: Lagrange Multiplier Test of Residual Autocorrelation
+  type: Table
+  visible: (lmTest)
+  refs:
+  - tsfamily
+  columns:
+  - name: lag
+    title: Lag
+    type: integer
+  - name: stat
+    title: χ²
+    type: number
+  - name: df
+    title: df
+    type: integer
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - lmTest
+  - testLags
+- name: granger
+  title: Granger Causality
+  type: Table
+  visible: (granger)
+  refs:
+  - tsfamily
+  - granger1969
+  columns:
+  - name: eq
+    title: Equation
+    type: text
+    combineBelow: true
+  - name: excluded
+    title: Excluded
+    type: text
+  - name: f
+    title: F
+    type: number
+  - name: df1
+    title: df1
+    type: integer
+  - name: df2
+    title: df2
+    type: integer
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - granger
+- name: irf
+  title: Impulse Responses
+  type: Table
+  visible: (irfTable)
+  refs:
+  - tsfamily
+  - pesaran1998
+  columns:
+  - name: impulse
+    title: Impulse
+    type: text
+    combineBelow: true
+  - name: response
+    title: Response
+    type: text
+    combineBelow: true
+  - name: h
+    title: Horizon
+    type: integer
+  - name: value
+    title: Response
+    type: number
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - irfType
+  - cumulative
+  - horizon
+  - irfCI
+  - boot
+  - seed
+  - ciWidth
+  - irfTable
+- name: irfFig
+  title: Impulse Responses
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotIrf
+  visible: (irfPlot)
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - irfType
+  - cumulative
+  - horizon
+  - irfCI
+  - boot
+  - seed
+  - ciWidth
+  - irfPlot
+- name: fevd
+  title: Forecast Error Variance Decomposition
+  type: Table
+  visible: (fevdTable)
+  refs:
+  - tsfamily
+  columns:
+  - name: response
+    title: Variable
+    type: text
+    combineBelow: true
+  - name: h
+    title: Horizon
+    type: integer
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - horizon
+  - fevdTable
+- name: fevdFig
+  title: Forecast Error Variance Decomposition
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotFevd
+  visible: (fevdPlot)
+  clearWith:
+  - series
+  - exog
+  - time
+  - freq
+  - logs
+  - difference
+  - lagMethod
+  - lags
+  - maxLag
+  - det
+  - seasonal
+  - horizon
+  - fevdPlot

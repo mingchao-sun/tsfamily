@@ -1,0 +1,204 @@
+name: tsreg
+title: Time Series Regression
+jrs: '1.1'
+items:
+- name: model
+  title: Model
+  type: Table
+  rows: 1
+  refs:
+  - tsfamily
+  - newey1987
+  columns:
+  - name: n
+    title: N
+    type: integer
+  - name: first
+    title: First Period
+    type: text
+  - name: last
+    title: Last Period
+    type: text
+  - name: r2
+    title: R²
+    type: number
+  - name: adjr2
+    title: Adjusted R²
+    type: number
+  - name: sigma
+    title: Residual SD
+    type: number
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal
+- name: coef
+  title: Coefficients
+  type: Table
+  refs:
+  - tsfamily
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal
+  - se
+  - hacLags
+  - ciWidth
+- name: longrun
+  title: Long-Run Multipliers
+  type: Table
+  visible: (longRun)
+  refs:
+  - tsfamily
+  columns:
+  - name: term
+    title: Variable
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal
+  - se
+  - hacLags
+  - ciWidth
+  - longRun
+- name: diag
+  title: Residual Diagnostics
+  type: Table
+  visible: (diagnostics)
+  refs:
+  - tsfamily
+  - breusch1978
+  - engle1982
+  columns:
+  - name: test
+    title: Test
+    type: text
+  - name: h0
+    title: H0
+    type: text
+  - name: stat
+    title: Statistic
+    type: number
+  - name: df
+    title: df
+    type: integer
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal
+  - diagnostics
+  - testLags
+- name: cusumPlot
+  title: Recursive CUSUM
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotCusum
+  visible: (cusum)
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal
+  - cusum
+- name: resid
+  title: Residuals
+  type: Output
+  varTitle: Residuals (time series regression)
+  varDescription: Residuals of the time series regression
+  measureType: continuous
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal
+- name: fitted
+  title: Fitted values
+  type: Output
+  varTitle: Fitted (time series regression)
+  varDescription: Fitted values of the time series regression
+  measureType: continuous
+  clearWith:
+  - dep
+  - regs
+  - time
+  - freq
+  - yLags
+  - xLags
+  - trend
+  - seasonal

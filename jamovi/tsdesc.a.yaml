@@ -1,0 +1,82 @@
+name: tsdesc
+title: Series Check and Description
+jas: '1.2'
+version: 1.0.0
+menuGroup: TimeSeries
+menuSubgroup: Preliminary
+menuTitle: Series Check
+menuSubtitle: Time variable, missing values and autocorrelation
+options:
+- name: data
+  type: Data
+- name: series
+  title: Series
+  type: Variables
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: time
+  title: Time variable (optional)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: freq
+  title: Frequency
+  type: List
+  options:
+  - name: auto
+    title: Automatic
+  - name: annual
+    title: Annual
+  - name: quarterly
+    title: Quarterly
+  - name: monthly
+    title: Monthly
+  - name: weekly
+    title: Weekly
+  - name: daily
+    title: Daily (trading days)
+  - name: other
+    title: Other
+  default: auto
+- name: logs
+  title: Natural logarithm
+  type: Bool
+  default: false
+- name: diff
+  title: Ordinary differences
+  type: Integer
+  default: 0
+  min: 0
+  max: 2
+- name: seasonalDiff
+  title: Seasonal difference
+  type: Bool
+  default: false
+- name: lbLags
+  title: Ljung-Box lags (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 500
+- name: acfTable
+  title: Autocorrelation table
+  type: Bool
+  default: false
+- name: acfLags
+  title: Lags shown (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 500
+- name: seriesPlot
+  title: Series plot
+  type: Bool
+  default: true
+- name: acfPlot
+  title: ACF and PACF plot
+  type: Bool
+  default: false

@@ -1,0 +1,133 @@
+name: tsvar
+title: Vector Autoregression
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Endogenous Series
+    children:
+    - type: VariablesListBox
+      name: series
+      isTarget: true
+  - type: TargetLayoutBox
+    label: Exogenous Variables
+    children:
+    - type: VariablesListBox
+      name: exog
+      isTarget: true
+  - type: TargetLayoutBox
+    label: Time Variable
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+- type: LayoutBox
+  margin: large
+  children:
+  - type: ComboBox
+    name: freq
+  - type: CheckBox
+    name: logs
+  - type: CheckBox
+    name: difference
+- type: CollapseBox
+  label: Model
+  collapsed: false
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: ComboBox
+      name: lagMethod
+    - type: TextBox
+      name: lags
+      label: Number of lags
+      format: number
+      enable: (lagMethod:fixed)
+    - type: TextBox
+      name: maxLag
+      label: Maximum lag (0 = automatic)
+      format: number
+    - type: ComboBox
+      name: det
+    - type: CheckBox
+      name: seasonal
+- type: CollapseBox
+  label: Estimates and Tests
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: selectTable
+    - type: CheckBox
+      name: coefTable
+    - type: CheckBox
+      name: stability
+    - type: CheckBox
+      name: lmTest
+    - type: TextBox
+      name: testLags
+      label: Test up to lag
+      format: number
+      enable: (lmTest)
+    - type: CheckBox
+      name: granger
+- type: CollapseBox
+  label: Impulse Responses
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: irfPlot
+    - type: CheckBox
+      name: irfTable
+    - type: ComboBox
+      name: irfType
+    - type: CheckBox
+      name: cumulative
+    - type: TextBox
+      name: horizon
+      label: Horizon
+      format: number
+    - type: CheckBox
+      name: irfCI
+    - type: TextBox
+      name: boot
+      label: Bootstrap replications
+      format: number
+      enable: (irfCI)
+    - type: TextBox
+      name: seed
+      label: Random seed
+      format: number
+      enable: (irfCI)
+    - type: TextBox
+      name: ciWidth
+      label: Confidence level (%)
+      format: number
+      enable: (irfCI)
+- type: CollapseBox
+  label: Variance Decomposition
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: fevdTable
+    - type: CheckBox
+      name: fevdPlot

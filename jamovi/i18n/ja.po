@@ -1,0 +1,1301 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08 00:00:00+0900\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+"Language: ja\n"
+
+msgid "1%"
+msgstr "1%"
+
+msgid "10%"
+msgstr "10%"
+
+msgid "200 periods; x is a random walk and y = 1 + 2x + stationary noise."
+msgstr "200期間。xはランダムウォーク、y = 1 + 2x + 定常ノイズ。"
+
+msgid "5%"
+msgstr "5%"
+
+msgid "96 months with a level change of -5 and a slope change of 0.2 from observation 61."
+msgstr "96か月。61番目の観測から水準が-5、傾きが0.2変化します。"
+
+msgid "ACF"
+msgstr "ACF"
+
+msgid "ACF and PACF plot"
+msgstr "ACF・PACFプロット"
+
+msgid "ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews"
+msgstr "ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews"
+
+msgid "Adjusted R²"
+msgstr "調整済みR²"
+
+msgid "After"
+msgstr "介入後"
+
+msgid "AIC"
+msgstr "AIC"
+
+msgid "Also test the first difference"
+msgstr "1階差も検定する"
+
+msgid "Annual"
+msgstr "年次"
+
+msgid "Annual US series, 1860-1988 (extended Nelson-Plosser data, urca package). All series except interest are natural logarithms. Time variable year."
+msgstr "米国の年次系列、1860～1988年（拡張Nelson-Plosserデータ、urcaパッケージ）。interest以外は自然対数です。時間変数はyear。"
+
+msgid "AR(1) ρ"
+msgstr "AR(1) ρ"
+
+msgid "AR(1), Prais-Winsten"
+msgstr "AR(1)、Prais-Winsten"
+
+msgid "ARDL bounds test"
+msgstr "ARDLバウンズ検定"
+
+msgid "ARDL Bounds Test"
+msgstr "ARDLバウンズ検定"
+
+msgid "ARDL Error Correction Form"
+msgstr "ARDLの誤差修正表示"
+
+msgid "ARDL lag order"
+msgstr "ARDLのラグ次数"
+
+msgid "ARDL Long-Run Coefficients"
+msgstr "ARDLの長期係数"
+
+msgid "Augmented Dickey-Fuller"
+msgstr "拡張Dickey-Fuller（ADF）"
+
+msgid "Autocorrelation"
+msgstr "自己相関"
+
+msgid "Autocorrelation and Partial Autocorrelation"
+msgstr "自己相関と偏自己相関"
+
+msgid "Autocorrelation table"
+msgstr "自己相関の表"
+
+msgid "Autocorrelations"
+msgstr "自己相関係数"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Bandwidth for PP and KPSS (0 = automatic)"
+msgstr "PPとKPSSのバンド幅（0 = 自動）"
+
+msgid "Before"
+msgstr "介入前"
+
+msgid "BIC"
+msgstr "BIC"
+
+msgid "Bootstrap intervals"
+msgstr "ブートストラップ区間"
+
+msgid "Bootstrap replications"
+msgstr "ブートストラップ回数"
+
+msgid "Bounds test case"
+msgstr "バウンズ検定のケース"
+
+msgid "Break"
+msgstr "変化点"
+
+msgid "Breusch-Godfrey χ²"
+msgstr "Breusch-Godfrey χ²"
+
+msgid "Canadian labour market"
+msgstr "カナダの労働市場"
+
+msgid "Classical"
+msgstr "通常"
+
+msgid "Coefficients"
+msgstr "係数"
+
+msgid "Cointegrating rank (0 = from the trace test)"
+msgstr "共和分ランク（0 = トレース検定で決定）"
+
+msgid "Cointegrating regression"
+msgstr "共和分回帰の確定項"
+
+msgid "Cointegrating Relations"
+msgstr "共和分関係"
+
+msgid "Cointegrating Vectors (β)"
+msgstr "共和分ベクトル（β）"
+
+msgid "Cointegration"
+msgstr "共和分"
+
+msgid "Cointegration and Error Correction"
+msgstr "共和分と誤差修正"
+
+msgid "Confidence level"
+msgstr "信頼水準"
+
+msgid "Confidence level (%)"
+msgstr "信頼水準（%）"
+
+msgid "Constant"
+msgstr "定数項"
+
+msgid "Constant and trend"
+msgstr "定数項とトレンド"
+
+msgid "Control series (optional)"
+msgstr "対照系列（任意）"
+
+msgid "Control Series (Optional)"
+msgstr "対照系列（任意）"
+
+msgid "Critical Values"
+msgstr "臨界値"
+
+msgid "Cumulative responses"
+msgstr "累積応答"
+
+msgid "CUSUM plot"
+msgstr "CUSUMプロット"
+
+msgid "Daily (trading days)"
+msgstr "日次（営業日）"
+
+msgid "Daily closing prices 1991-1998 (business days). Time variable day (running number)."
+msgstr "日次の終値、1991～1998年（営業日）。時間変数はday（通し番号）。"
+
+msgid "Danish money demand"
+msgstr "デンマークの貨幣需要"
+
+msgid "Dependent variable"
+msgstr "被説明変数"
+
+msgid "Dependent Variable"
+msgstr "被説明変数"
+
+msgid "Deterministic terms"
+msgstr "確定項"
+
+msgid "df"
+msgstr "df"
+
+msgid "DF-GLS"
+msgstr "DF-GLS"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "Diagnostics"
+msgstr "診断"
+
+msgid "Distributed lags, ADL and Newey-West errors"
+msgstr "分布ラグ・ADL・Newey-West標準誤差"
+
+msgid "Durbin-Watson"
+msgstr "Durbin-Watson"
+
+msgid "Econometric time series analysis: series checks, unit root tests, time series regression, vector autoregression, cointegration and interrupted time series."
+msgstr "計量時系列分析：系列の確認、単位根検定、時系列回帰、ベクトル自己回帰、共和分、中断時系列分析。"
+
+msgid "Effect"
+msgstr "効果"
+
+msgid "Effect after this many periods"
+msgstr "この期間数後の効果"
+
+msgid "Effect of the Intervention"
+msgstr "介入の効果"
+
+msgid "Eigenvalue"
+msgstr "固有値"
+
+msgid "Endogenous Series"
+msgstr "内生系列"
+
+msgid "Endogenous series (their order is the Cholesky order)"
+msgstr "内生系列（並び順がコレスキー順序）"
+
+msgid "Engle-Granger"
+msgstr "Engle-Granger"
+
+msgid "Engle-Granger Cointegrating Regression"
+msgstr "Engle-Grangerの共和分回帰"
+
+msgid "Engle-Granger test"
+msgstr "Engle-Granger検定"
+
+msgid "Engle-Granger Test (ADF on the Residuals)"
+msgstr "Engle-Granger検定（残差のADF検定）"
+
+msgid "Engle-Granger, Johansen and VECM, ARDL bounds"
+msgstr "Engle-Granger・JohansenとVECM・ARDLバウンズ検定"
+
+msgid "Equation"
+msgstr "方程式"
+
+msgid "Equations"
+msgstr "各方程式"
+
+msgid "Error Correction Equations"
+msgstr "誤差修正方程式"
+
+msgid "Error correction form"
+msgstr "誤差修正表示"
+
+msgid "Errors"
+msgstr "誤差"
+
+msgid "Estimate"
+msgstr "推定値"
+
+msgid "Estimates and Tests"
+msgstr "推定値と検定"
+
+msgid "European stock indices"
+msgstr "欧州の株価指数"
+
+msgid "Excluded"
+msgstr "除外した変数"
+
+msgid "Exogenous variables"
+msgstr "外生変数"
+
+msgid "Exogenous Variables"
+msgstr "外生変数"
+
+msgid "First Difference"
+msgstr "1階差"
+
+msgid "First differences"
+msgstr "1階差"
+
+msgid "First Period"
+msgstr "最初の期間"
+
+msgid "First period of the intervention"
+msgstr "介入の最初の期間"
+
+msgid "First Time"
+msgstr "最初の時点"
+
+msgid "Fitted values"
+msgstr "予測値"
+
+msgid "Fixed"
+msgstr "固定"
+
+msgid "Forecast Error Variance Decomposition"
+msgstr "予測誤差の分散分解"
+
+msgid "Form"
+msgstr "形"
+
+msgid "FPE"
+msgstr "FPE"
+
+msgid "Frequency"
+msgstr "頻度"
+
+msgid "Generalised"
+msgstr "一般化"
+
+msgid "Granger causality"
+msgstr "グレンジャー因果性"
+
+msgid "Granger Causality"
+msgstr "グレンジャー因果性"
+
+msgid "H0"
+msgstr "H0"
+
+msgid "Heteroskedasticity-robust (HC1)"
+msgstr "不均一分散に頑健（HC1）"
+
+msgid "Horizon"
+msgstr "予測期間"
+
+msgid "HQIC"
+msgstr "HQIC"
+
+msgid "I(0)"
+msgstr "I(0)"
+
+msgid "I(1)"
+msgstr "I(1)"
+
+msgid "II. Restricted constant"
+msgstr "II．制約付き定数項"
+
+msgid "III. Unrestricted constant"
+msgstr "III．制約なし定数項"
+
+msgid "Impulse"
+msgstr "ショック"
+
+msgid "Impulse response plot"
+msgstr "インパルス応答のプロット"
+
+msgid "Impulse response table"
+msgstr "インパルス応答の表"
+
+msgid "Impulse responses"
+msgstr "インパルス応答の種類"
+
+msgid "Impulse Responses"
+msgstr "インパルス応答"
+
+msgid "Independent"
+msgstr "独立"
+
+msgid "Inference"
+msgstr "推測"
+
+msgid "Intercept"
+msgstr "切片"
+
+msgid "Intercept and trend"
+msgstr "切片とトレンド"
+
+msgid "Interrupted Time Series"
+msgstr "中断時系列分析"
+
+msgid "IV. Restricted trend"
+msgstr "IV．制約付きトレンド"
+
+msgid "Johansen and VECM"
+msgstr "JohansenとVECM"
+
+msgid "Johansen rank tests"
+msgstr "Johansenのランク検定"
+
+msgid "Johansen Tests of the Cointegrating Rank"
+msgstr "Johansenの共和分ランク検定"
+
+msgid "KPSS"
+msgstr "KPSS"
+
+msgid "Lag"
+msgstr "ラグ"
+
+msgid "Lag order"
+msgstr "ラグ次数"
+
+msgid "Lag Order Selection"
+msgstr "ラグ次数の選択"
+
+msgid "Lag order statistics"
+msgstr "ラグ次数の選択統計量"
+
+msgid "Lag order, Granger causality, impulse responses"
+msgstr "ラグ次数・グレンジャー因果性・インパルス応答"
+
+msgid "Lag selection"
+msgstr "ラグ選択"
+
+msgid "Lagrange Multiplier Test of Residual Autocorrelation"
+msgstr "残差自己相関のLM検定"
+
+msgid "Lags"
+msgstr "ラグ"
+
+msgid "Lags and Bandwidth"
+msgstr "ラグとバンド幅"
+
+msgid "Lags of each regressor"
+msgstr "各説明変数のラグ"
+
+msgid "Lags of the autocorrelation and ARCH tests"
+msgstr "自己相関検定とARCH検定のラグ数"
+
+msgid "Lags of the autocorrelation test"
+msgstr "自己相関検定のラグ数"
+
+msgid "Lags of the dependent variable"
+msgstr "被説明変数のラグ"
+
+msgid "Lags of the regressors"
+msgstr "説明変数のラグ"
+
+msgid "Lags of the residual test"
+msgstr "残差検定のラグ"
+
+msgid "Lags of the test"
+msgstr "検定のラグ数"
+
+msgid "Lags of the tests"
+msgstr "検定のラグ数"
+
+msgid "Lags of the VAR in levels"
+msgstr "水準VARのラグ数"
+
+msgid "Lags shown (0 = automatic)"
+msgstr "表示するラグ数（0 = 自動）"
+
+msgid "Last Period"
+msgstr "最後の期間"
+
+msgid "Last Time"
+msgstr "最後の時点"
+
+msgid "Level"
+msgstr "水準"
+
+msgid "Level change"
+msgstr "水準の変化"
+
+msgid "Linear trend"
+msgstr "線形トレンド"
+
+msgid "Ljung-Box lags (0 = automatic)"
+msgstr "Ljung-Boxのラグ数（0 = 自動）"
+
+msgid "Ljung-Box Test of No Autocorrelation"
+msgstr "Ljung-Box検定（自己相関なし）"
+
+msgid "Log-Likelihood"
+msgstr "対数尤度"
+
+msgid "Long-run multipliers"
+msgstr "長期乗数"
+
+msgid "Long-Run Multipliers"
+msgstr "長期乗数"
+
+msgid "Lower"
+msgstr "下限"
+
+msgid "LR"
+msgstr "LR"
+
+msgid "Maximum"
+msgstr "最大値"
+
+msgid "Maximum Eigenvalue"
+msgstr "最大固有値"
+
+msgid "Maximum lag"
+msgstr "最大ラグ"
+
+msgid "Maximum lag (0 = automatic)"
+msgstr "最大ラグ（0 = 自動）"
+
+msgid "Maximum lag for the selection (0 = automatic)"
+msgstr "選択に使う最大ラグ（0 = 自動）"
+
+msgid "Mean"
+msgstr "平均"
+
+msgid "Minimum"
+msgstr "最小値"
+
+msgid "Missing Inside"
+msgstr "内部の欠測"
+
+msgid "Missing Periods and Values"
+msgstr "欠けている期間と値"
+
+msgid "Model"
+msgstr "モデル"
+
+msgid "Modulus"
+msgstr "絶対値"
+
+msgid "Monthly"
+msgstr "月次"
+
+msgid "Monthly data, 1969-1984. Time variable month; law = 1 once seat belts were compulsory."
+msgstr "月次データ、1969～1984年。時間変数はmonth。lawはシートベルト着用義務化後に1。"
+
+msgid "Multiple Equations"
+msgstr "多変量モデル"
+
+msgid "Natural logarithm"
+msgstr "自然対数"
+
+msgid "Nelson and Plosser macroeconomic series"
+msgstr "Nelson-Plosserのマクロ経済系列"
+
+msgid "Newey-West (HAC)"
+msgstr "Newey-West（HAC）"
+
+msgid "Newey-West lags (0 = automatic)"
+msgstr "Newey-Westのラグ数（0 = 自動）"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Number of lags"
+msgstr "ラグ数"
+
+msgid "Observed, Fitted and Counterfactual"
+msgstr "観測値・予測値・反事実"
+
+msgid "Ordinary differences"
+msgstr "通常の階差の回数"
+
+msgid "Orthogonalised (Cholesky)"
+msgstr "直交化（コレスキー）"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Outcome series"
+msgstr "結果系列"
+
+msgid "Outcome Series"
+msgstr "結果系列"
+
+msgid "PACF"
+msgstr "PACF"
+
+msgid "Period"
+msgstr "期間"
+
+msgid "Phillips-Perron"
+msgstr "Phillips-Perron"
+
+msgid "Plot of the cointegrating relations"
+msgstr "共和分関係のプロット"
+
+msgid "Plots"
+msgstr "プロット"
+
+msgid "Points to"
+msgstr "示唆"
+
+msgid "Policy Evaluation"
+msgstr "政策評価"
+
+msgid "Preliminary"
+msgstr "事前の確認"
+
+msgid "Problem"
+msgstr "問題"
+
+msgid "Quarterly"
+msgstr "四半期"
+
+msgid "Quarterly Danish data, 1974Q1-1987Q3 (urca package). Time variable quarter."
+msgstr "デンマークの四半期データ、1974Q1～1987Q3（urcaパッケージ）。時間変数はquarter。"
+
+msgid "Quarterly data 1980Q1-2000Q4 (vars package). e employment, prod labour productivity, rw real wage, U unemployment rate."
+msgstr "四半期データ、1980Q1～2000Q4（varsパッケージ）。e：雇用、prod：労働生産性、rw：実質賃金、U：失業率。"
+
+msgid "R²"
+msgstr "R²"
+
+msgid "Random seed"
+msgstr "乱数の種"
+
+msgid "Rank"
+msgstr "ランク"
+
+msgid "Rank (0 = from the trace test)"
+msgstr "ランク（0 = トレース検定で決定）"
+
+msgid "Recursive CUSUM"
+msgstr "逐次CUSUM"
+
+msgid "Regressors"
+msgstr "説明変数"
+
+msgid "Report the effect after this many periods"
+msgstr "この期間数後の効果を報告する"
+
+msgid "Residual autocorrelation"
+msgstr "残差の自己相関"
+
+msgid "Residual diagnostics"
+msgstr "残差診断"
+
+msgid "Residual Diagnostics"
+msgstr "残差診断"
+
+msgid "Residual SD"
+msgstr "残差の標準偏差"
+
+msgid "Residuals"
+msgstr "残差"
+
+msgid "Response"
+msgstr "応答"
+
+msgid "Restricted constant"
+msgstr "制約付き定数項"
+
+msgid "Restricted trend"
+msgstr "制約付きトレンド"
+
+msgid "Result at 5%"
+msgstr "5%水準の判定"
+
+msgid "RMSE"
+msgstr "RMSE"
+
+msgid "Road casualties and the seat belt law (UK)"
+msgstr "道路交通の死傷者とシートベルト法（英国）"
+
+msgid "Root"
+msgstr "根"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "SBIC"
+msgstr "SBIC"
+
+msgid "SD"
+msgstr "標準偏差"
+
+msgid "SE"
+msgstr "標準誤差"
+
+msgid "Seasonal difference"
+msgstr "季節階差"
+
+msgid "Seasonal dummies"
+msgstr "季節ダミー"
+
+msgid "Segmented Regression"
+msgstr "区分回帰"
+
+msgid "Segmented regression with an optional control series"
+msgstr "区分回帰（対照系列も指定可）"
+
+msgid "Series"
+msgstr "系列"
+
+msgid "Series (the first one is the dependent variable)"
+msgstr "系列（最初が被説明変数）"
+
+msgid "Series Check"
+msgstr "系列の確認"
+
+msgid "Series Check and Description"
+msgstr "系列の確認と記述"
+
+msgid "Series Overview"
+msgstr "系列の概要"
+
+msgid "Series plot"
+msgstr "系列プロット"
+
+msgid "Series plot with counterfactual"
+msgstr "反事実を含むプロット"
+
+msgid "Simulated cointegrated series"
+msgstr "共和分系列の模擬データ"
+
+msgid "Simulated interrupted time series"
+msgstr "中断時系列の模擬データ"
+
+msgid "Single Equation"
+msgstr "単一方程式"
+
+msgid "Slope change"
+msgstr "傾きの変化"
+
+msgid "Stability"
+msgstr "安定性"
+
+msgid "Stability (Companion Matrix Eigenvalues)"
+msgstr "安定性（同伴行列の固有値）"
+
+msgid "Standard errors"
+msgstr "標準誤差"
+
+msgid "Statistic"
+msgstr "統計量"
+
+msgid "Summary"
+msgstr "要約"
+
+msgid "Term"
+msgstr "項"
+
+msgid "Test"
+msgstr "検定"
+
+msgid "Test up to lag"
+msgstr "検定する最大ラグ"
+
+msgid "Tests"
+msgstr "検定"
+
+msgid "Time Index"
+msgstr "時間インデックス"
+
+msgid "Time Series Family"
+msgstr "時系列分析ファミリー"
+
+msgid "Time Series Regression"
+msgstr "時系列回帰"
+
+msgid "Time Variable"
+msgstr "時間変数"
+
+msgid "Time variable (optional)"
+msgstr "時間変数（任意）"
+
+msgid "Time variable, missing values and autocorrelation"
+msgstr "時間変数・欠測・自己相関"
+
+msgid "TimeSeries"
+msgstr "時系列"
+
+msgid "Trace"
+msgstr "トレース"
+
+msgid "Transformation"
+msgstr "変換"
+
+msgid "Trend"
+msgstr "トレンド"
+
+msgid "Trimming"
+msgstr "端の除外割合"
+
+msgid "Unit Root and Stationarity Tests"
+msgstr "単位根検定と定常性検定"
+
+msgid "Unit Root Tests"
+msgstr "単位根検定"
+
+msgid "Unrestricted constant"
+msgstr "制約なし定数項"
+
+msgid "Upper"
+msgstr "上限"
+
+msgid "V. Unrestricted trend"
+msgstr "V．制約なしトレンド"
+
+msgid "Value"
+msgstr "値"
+
+msgid "Values"
+msgstr "値の数"
+
+msgid "Variable"
+msgstr "変数"
+
+msgid "Variance Decomposition"
+msgstr "分散分解"
+
+msgid "Variance decomposition plot"
+msgstr "分散分解のプロット"
+
+msgid "Variance decomposition table"
+msgstr "分散分解の表"
+
+msgid "Vector Autoregression"
+msgstr "ベクトル自己回帰（VAR）"
+
+msgid "Vector error correction model"
+msgstr "ベクトル誤差修正モデル"
+
+msgid "Weekly"
+msgstr "週次"
+
+msgid "When"
+msgstr "時点"
+
+msgid "Zivot-Andrews"
+msgstr "Zivot-Andrews"
+
+msgid "Zivot-Andrews break in"
+msgstr "Zivot-Andrewsの変化点"
+
+msgid "Zivot-Andrews trimming"
+msgstr "Zivot-Andrewsの端の除外割合"
+
+msgid "Error correction %s"
+msgstr "誤差修正項%s"
+
+msgid "Season %s"
+msgstr "季節%s"
+
+msgid "%1$s (lag %2$s)"
+msgstr "%1$s（ラグ%2$s）"
+
+msgid "No time variable: the rows are taken as consecutive periods in their current order."
+msgstr "時間変数がないため、現在の行の順を連続する期間とみなします。"
+
+msgid "The rows were not in time order; they were sorted by the time variable for the analysis (the data set is unchanged)."
+msgstr "行が時間順ではなかったため、分析では時間変数で並べ替えました（データは変更していません）。"
+
+msgid "The observations are treated as one sequence; calendar gaps are not checked for this frequency."
+msgstr "観測を1本の系列とみなします。この頻度では暦上の空きを確認しません。"
+
+msgid "%s%% Confidence Interval"
+msgstr "%s%% 信頼区間"
+
+msgid "Seasonal dummies need quarterly, monthly, weekly or daily data (set the frequency)."
+msgstr "季節ダミーには四半期・月次・週次・日次のデータが必要です（頻度を指定してください）。"
+
+msgid "The Engle-Granger test allows at most 5 regressors."
+msgstr "Engle-Granger検定の説明変数は5個までです。"
+
+msgid "The VECM needs at least one lag in levels."
+msgstr "VECMには水準で1以上のラグが必要です。"
+
+msgid "Too few observations for this number of series and lags."
+msgstr "この系列数とラグ数には観測が少なすぎます。"
+
+msgid "The levels of the series are collinear."
+msgstr "系列の水準が共線です。"
+
+msgid "The cointegrating rank must be between 1 and %d."
+msgstr "共和分ランクは1から%dの間にしてください。"
+
+msgid "Too many lag combinations (%d). Reduce the maximum lag."
+msgstr "ラグの組み合わせが多すぎます（%d）。最大ラグを小さくしてください。"
+
+msgid "Too few observations for a maximum lag of %d."
+msgstr "最大ラグ%dには観測が少なすぎます。"
+
+msgid "Too few observations (%d) for %d coefficients."
+msgstr "%2$d個の係数に対して観測（%1$d）が少なすぎます。"
+
+msgid "The estimated autocorrelation of the errors is outside (-1, 1); the series may have a unit root."
+msgstr "誤差の自己相関の推定値が(-1, 1)の外です。系列に単位根がある可能性があります。"
+
+msgid "The time variable mixes formats: '%s' does not look like '%s'."
+msgstr "時間変数の形式が混在しています：'%s'は'%s'と形式が異なります。"
+
+msgid "Decimal time values such as '%s' are not supported. Use labels like 2020-01, 2020Q1 or 2020-01-31."
+msgstr "'%s'のような小数の時間値は使えません。2020-01、2020Q1、2020-01-31のような表記にしてください。"
+
+msgid "The time value '%s' is not recognised. Supported: 2020, 2020-01, 2020M01, 2020Q1, 2020-01-31, 2020/1/31."
+msgstr "時間値'%s'を認識できません。使える形式：2020、2020-01、2020M01、2020Q1、2020-01-31、2020/1/31。"
+
+msgid "The frequency '%s' does not fit time values like '%s'. Choose Automatic."
+msgstr "頻度'%s'は'%s'のような時間値に合いません。「自動」を選んでください。"
+
+msgid "'%s' is not a valid time value."
+msgstr "'%s'は正しい時間値ではありません。"
+
+msgid "'%s' is not a valid date."
+msgstr "'%s'は正しい日付ではありません。"
+
+msgid "The series have no values."
+msgstr "系列に値がありません。"
+
+msgid "The time variable is empty in row %d although the series have values there."
+msgstr "%d行目は系列に値がありますが、時間変数が空です。"
+
+msgid "The time variable has no values."
+msgstr "時間変数に値がありません。"
+
+msgid "The time period '%s' occurs more than once. Each period may appear only once (panel data are not supported)."
+msgstr "期間'%s'が複数回あります。各期間は1回だけにしてください（パネルデータには対応していません）。"
+
+msgid "The time values are not evenly spaced. Set the frequency to Other."
+msgstr "時間値の間隔が一定ではありません。頻度を「その他」にしてください。"
+
+msgid "Periods are missing from the data: %d after '%s'. Add the rows or check the frequency."
+msgstr "データに欠けた期間があります：'%2$s'の後に%1$d期間。行を追加するか頻度を確認してください。"
+
+msgid "'%s' has %d missing value(s) inside the series, the first at '%s'. They cannot be skipped without changing the lags."
+msgstr "'%s'の系列内部に欠測値が%d個あります（最初は'%s'）。読み飛ばすとラグが変わるため続行できません。"
+
+msgid "The variables have no period in common."
+msgstr "変数に共通の期間がありません。"
+
+msgid "The logarithm needs positive values; '%s' has values of zero or less."
+msgstr "対数には正の値が必要です。'%s'には0以下の値があります。"
+
+msgid "'%s' is too short for the requested differences."
+msgstr "'%s'は指定した階差をとるには短すぎます。"
+
+msgid "A seasonal difference needs quarterly, monthly, weekly or daily data (set the frequency)."
+msgstr "季節階差には四半期・月次・週次・日次のデータが必要です（頻度を指定してください）。"
+
+msgid "The regression is singular: a variable is constant or repeats other variables."
+msgstr "回帰が特異です。定数の変数か、他の変数と重複する変数があります。"
+
+msgid "Too few observations for %d lag(s)."
+msgstr "ラグ%dには観測が少なすぎます。"
+
+msgid "DF-GLS needs a constant or a trend."
+msgstr "DF-GLSには定数項かトレンドが必要です。"
+
+msgid "Too few observations for the Phillips-Perron test."
+msgstr "Phillips-Perron検定には観測が少なすぎます。"
+
+msgid "KPSS needs a constant or a trend."
+msgstr "KPSSには定数項かトレンドが必要です。"
+
+msgid "Too few observations for the Zivot-Andrews test."
+msgstr "Zivot-Andrews検定には観測が少なすぎます。"
+
+msgid "Too few observations (%d) for %d coefficients in each equation."
+msgstr "各式の%2$d個の係数に対して観測（%1$d）が少なすぎます。"
+
+msgid "The regressors of the VAR are collinear: check for constant or duplicated series."
+msgstr "VARの説明変数が共線です。定数の系列や重複した系列がないか確認してください。"
+
+msgid "The residual covariance matrix is singular: some series are exact combinations of others."
+msgstr "残差共分散行列が特異です。他の系列の完全な線形結合になっている系列があります。"
+
+msgid "F (levels jointly zero)"
+msgstr "F（水準項が同時にゼロ）"
+
+msgid "t (adjustment zero)"
+msgstr "t（調整係数がゼロ）"
+
+msgid "At most 8 series."
+msgstr "系列は8個までです。"
+
+msgid "Cointegration analysis needs at least 30 observations."
+msgstr "共和分分析には30観測以上必要です。"
+
+msgid "These methods assume series that are I(1) (ARDL: I(0) or I(1), never I(2)): check them with the unit root tests."
+msgstr "これらの方法は系列がI(1)であること（ARDLはI(0)かI(1)で、I(2)は不可）を前提とします。単位根検定で確認してください。"
+
+msgid "The Engle-Granger test allows at most 6 series and was left out."
+msgstr "Engle-Granger検定は6系列までのため省きました。"
+
+msgid "Dependent variable: %s. The usual standard errors are not valid in this regression and are not shown."
+msgstr "被説明変数：%s。この回帰では通常の標準誤差が無効なため表示しません。"
+
+msgid "H0: no cointegration. Critical values and p of MacKinnon for cointegration tests."
+msgstr "帰無仮説：共和分なし。臨界値とp値は共和分検定用のMacKinnonの値です。"
+
+msgid "Engle-Granger residual"
+msgstr "Engle-Grangerの残差"
+
+msgid "H0 in each row: at most this many cointegrating relations. The sequential trace test at 5%% gives rank %d. %d observations, VAR(%d) in levels."
+msgstr "各行の帰無仮説：共和分関係は多くてもこの数。5%%水準の逐次トレース検定によるランクは%dです。%d観測、水準VAR(%d)。"
+
+msgid "The trace test finds no cointegration, so no error correction model is estimated. A VAR in first differences fits this case."
+msgstr "トレース検定では共和分が見られないため、誤差修正モデルは推定しません。この場合は1階差のVARが適しています。"
+
+msgid "The cointegrating rank must be below the number of series (%d)."
+msgstr "共和分ランクは系列数（%d）より小さくしてください。"
+
+msgid "The trace test indicates full rank: the series look stationary in levels, and no error correction model is estimated."
+msgstr "トレース検定はフルランクを示しています。系列は水準で定常とみられるため、誤差修正モデルは推定しません。"
+
+msgid "Relation %d"
+msgstr "関係%d"
+
+msgid "Normalisation: the first %d series have coefficient one or zero. Each relation is the sum of coefficient times term and is stationary."
+msgstr "正規化：最初の%d系列の係数を1または0にしています。各関係は係数と項の積の和で、定常です。"
+
+msgid "The model imposes %d unit root(s); the largest other modulus of the companion matrix is %.3f."
+msgstr "モデルは%d個の単位根を課しています。その他の同伴行列の固有値の絶対値の最大は%.3fです。"
+
+msgid "The error correction model is not stable beyond the imposed unit roots: check the rank and the lags."
+msgstr "誤差修正モデルは、課した単位根以外でも安定ではありません。ランクとラグを確認してください。"
+
+msgid "Johansen relation %d"
+msgstr "Johansenの共和分関係%d"
+
+msgid "Level relationship"
+msgstr "レベル関係あり"
+
+msgid "No level relationship"
+msgstr "レベル関係なし"
+
+msgid "Inconclusive"
+msgstr "判定できない"
+
+msgid "ARDL(%s), dependent variable %s, %d observations from %s. Asymptotic critical values simulated after Pesaran, Shin and Smith."
+msgstr "ARDL(%s)、被説明変数%s、%d観測（%sから）。臨界値はPesaran, Shin and Smithの設計でシミュレーションした漸近値です。"
+
+msgid "Critical values are tabulated for at most 6 regressors."
+msgstr "臨界値の表は説明変数6個までです。"
+
+msgid "Adjustment coefficient: %.4f (SE %.4f). The long-run coefficients are meaningful only if there is a level relationship."
+msgstr "調整係数：%.4f（標準誤差%.4f）。長期係数はレベル関係がある場合にのみ意味を持ちます。"
+
+msgid "Dependent variable: first difference of %s. The t value of the lagged level has the bounds distribution, not the usual one."
+msgstr "被説明変数：%sの1階差。水準ラグのt値は通常の分布ではなくバウンズ検定の分布に従います。"
+
+msgid "The ARDL adjustment coefficient is not negative: the model does not return to a long-run relation."
+msgstr "ARDLの調整係数が負ではありません。モデルは長期関係に戻りません。"
+
+msgid "The ARDL residuals are autocorrelated, which invalidates the bounds test: use more lags."
+msgstr "ARDLの残差に自己相関があり、バウンズ検定が無効になります。ラグを増やしてください。"
+
+msgid "Time"
+msgstr "時間"
+
+msgid "First period"
+msgstr "最初の期間"
+
+msgid "Last period"
+msgstr "最後の期間"
+
+msgid "Periods in the data"
+msgstr "データの期間数"
+
+msgid "Missing periods"
+msgstr "欠けている期間"
+
+msgid "Not checked"
+msgstr "確認していません"
+
+msgid "All series"
+msgstr "全系列"
+
+msgid "%d period(s) absent between %s and %s"
+msgstr "%2$sと%3$sの間の%1$d期間がありません"
+
+msgid "'%s' has no values."
+msgstr "'%s'には値がありません。"
+
+msgid "%d missing value(s), at %s%s"
+msgstr "欠測値%d個（%s%s）"
+
+msgid "Periods or values are missing (see the table). Autocorrelations are not computed for the affected series, and the other time series analyses will not run on them."
+msgstr "期間または値が欠けています（表を参照）。該当する系列の自己相関は計算せず、他の時系列分析もその系列では実行できません。"
+
+msgid "Type the first period of the intervention (as written in the time variable, or the row number without one)."
+msgstr "介入の最初の期間を入力してください（時間変数と同じ表記。時間変数がない場合は行番号）。"
+
+msgid "Select a level change, a slope change or both."
+msgstr "水準の変化か傾きの変化、または両方を選んでください。"
+
+msgid "The control series must differ from the outcome."
+msgstr "対照系列には結果系列と別のものを指定してください。"
+
+msgid "At least 3 periods are needed before and after the intervention (found %d and %d)."
+msgstr "介入の前後にそれぞれ3期間以上必要です（現在は%dと%d）。"
+
+msgid "Difference"
+msgstr "差"
+
+msgid "At the start"
+msgstr "開始時点"
+
+msgid "After %d periods"
+msgstr "%d期間後"
+
+msgid "At the end"
+msgstr "最終時点"
+
+msgid "All periods after"
+msgstr "介入後の全期間"
+
+msgid "The residuals are autocorrelated: standard errors for independent errors are not reliable."
+msgstr "残差に自己相関があるため、独立を仮定した標準誤差は信頼できません。"
+
+msgid "Standard errors for independent errors."
+msgstr "誤差の独立を仮定した標準誤差です。"
+
+msgid "Newey-West standard errors with %d lag(s)."
+msgstr "Newey-West標準誤差（ラグ%d）。"
+
+msgid "Prais-Winsten estimates with AR(1) errors."
+msgstr "AR(1)誤差のPrais-Winsten推定値です。"
+
+msgid "Time counts the periods from 1; the intervention starts at %s (period %d). Slope change counts from 0 at that period."
+msgstr "時間は期間を1から数えます。介入は%s（%d番目の期間）に始まります。傾きの変化はその期間を0として数えます。"
+
+msgid "Difference is the outcome minus the control series; its level and slope changes are the controlled estimates."
+msgstr "「差」は結果系列から対照系列を引いたもので、その水準と傾きの変化が対照を考慮した推定値です。"
+
+msgid "The data end before %d periods after the start."
+msgstr "データは開始から%d期間後より前で終わっています。"
+
+msgid "The change is an effect of the intervention only if nothing else changed at that time and the earlier trend would have continued."
+msgstr "この変化を介入の効果とみなせるのは、同じ時期に他の変化がなく、以前の傾向が続いたはずである場合に限られます。"
+
+msgid "'%s' is not a time value in the same format as the time variable (for example %s)."
+msgstr "'%s'は時間変数と同じ形式ではありません（例：%s）。"
+
+msgid "'%s' is after the last period of the data (%s)."
+msgstr "'%s'はデータの最後の期間（%s）より後です。"
+
+msgid "Solid: fitted. Dashed: counterfactual without the intervention."
+msgstr "実線：予測値。破線：介入がない場合の反事実。"
+
+msgid "Breusch-Godfrey (autocorrelation)"
+msgstr "Breusch-Godfrey（自己相関）"
+
+msgid "No autocorrelation up to lag %d"
+msgstr "ラグ%dまで自己相関なし"
+
+msgid "ARCH LM"
+msgstr "ARCH LM"
+
+msgid "No ARCH effects up to lag %d"
+msgstr "ラグ%dまでARCH効果なし"
+
+msgid "Breusch-Pagan (Koenker)"
+msgstr "Breusch-Pagan（Koenker）"
+
+msgid "Constant error variance"
+msgstr "誤差分散が一定"
+
+msgid "Jarque-Bera"
+msgstr "Jarque-Bera"
+
+msgid "Normal errors"
+msgstr "誤差が正規分布"
+
+msgid "The dependent variable cannot also be a regressor; use lags of the dependent variable instead."
+msgstr "被説明変数を説明変数にはできません。被説明変数のラグを使ってください。"
+
+msgid "Classical standard errors; they are too small when the errors are autocorrelated."
+msgstr "通常の標準誤差です。誤差に自己相関があると過小になります。"
+
+msgid "Heteroskedasticity-robust (HC1) standard errors; they do not allow for autocorrelation."
+msgstr "不均一分散に頑健な（HC1）標準誤差です。自己相関には対応していません。"
+
+msgid "Newey-West standard errors with %d lag(s), Bartlett weights and n/(n - k) adjustment."
+msgstr "Newey-West標準誤差（ラグ%d、Bartlettウェイト、n/(n - k)調整）。"
+
+msgid "Sum of the coefficients of the variable divided by one minus the sum of the lagged dependent variable; delta method."
+msgstr "その変数の係数の和を、1から被説明変数のラグ係数の和を引いた値で割ったものです（デルタ法）。"
+
+msgid "The coefficients of the lagged dependent variable sum to one or more: there is no stable long-run effect."
+msgstr "被説明変数のラグ係数の和が1以上です。安定した長期効果はありません。"
+
+msgid "The residuals are autocorrelated: consider Newey-West standard errors or more lags."
+msgstr "残差に自己相関があります。Newey-West標準誤差かラグの追加を検討してください。"
+
+msgid "With lags of the dependent variable, autocorrelated errors make the coefficients inconsistent: add lags."
+msgstr "被説明変数のラグがあるモデルで誤差に自己相関があると、係数は一致性を失います。ラグを追加してください。"
+
+msgid "Too few observations for the requested lags."
+msgstr "指定したラグ数に対して観測が少なすぎます。"
+
+msgid "CUSUM (5% bounds)"
+msgstr "CUSUM（5%境界）"
+
+msgid "Select at least one test. DF-GLS, KPSS and Zivot-Andrews need a constant or a trend."
+msgstr "検定を1つ以上選んでください。DF-GLS、KPSS、Zivot-Andrewsには定数項かトレンドが必要です。"
+
+msgid "DF-GLS, KPSS and Zivot-Andrews are not defined without deterministic terms and were left out."
+msgstr "DF-GLS、KPSS、Zivot-Andrewsは確定項なしでは定義されないため省きました。"
+
+msgid "'%s' has %d values; unit root tests need at least 20."
+msgstr "'%s'の値は%d個です。単位根検定には20個以上必要です。"
+
+msgid "'%s' has no variation around a straight line; it cannot be tested."
+msgstr "'%s'は直線のまわりに変動がないため検定できません。"
+
+msgid "Stationarity not rejected"
+msgstr "定常性を棄却しない"
+
+msgid "Stationarity rejected"
+msgstr "定常性を棄却"
+
+msgid "Unit root rejected"
+msgstr "単位根を棄却"
+
+msgid "Unit root not rejected"
+msgstr "単位根を棄却しない"
+
+msgid "H0 of ADF, DF-GLS, Phillips-Perron and Zivot-Andrews: unit root. H0 of KPSS: stationarity."
+msgstr "ADF、DF-GLS、Phillips-Perron、Zivot-Andrewsの帰無仮説は単位根、KPSSの帰無仮説は定常です。"
+
+msgid "The first differences are tested with a constant only."
+msgstr "1階差は定数項のみで検定しています。"
+
+msgid "KPSS p-values are interpolated from four critical values and limited to the range 0.01 to 0.10."
+msgstr "KPSSのp値は4つの臨界値から補間し、0.01～0.10の範囲に限っています。"
+
+msgid "Zivot-Andrews always includes a trend; Break is the first period of the new regime. Its H0 has no break."
+msgstr "Zivot-Andrewsは常にトレンドを含みます。変化点は新しい局面の最初の期間です。帰無仮説には構造変化がありません。"
+
+msgid "I(0): every selected test points to stationarity in levels. I(1): every test points to a unit root in levels and to stationarity in first differences. Otherwise the tests disagree."
+msgstr "I(0)：選んだすべての検定が水準で定常を示します。I(1)：すべての検定が水準で単位根、1階差で定常を示します。それ以外は検定結果が一致しません。"
+
+msgid "Zivot-Andrews is not counted."
+msgstr "Zivot-Andrewsは判定に含めていません。"
+
+msgid "Stationary"
+msgstr "定常"
+
+msgid "Unit root"
+msgstr "単位根"
+
+msgid "Tests disagree"
+msgstr "検定結果が不一致"
+
+msgid "I(2) or higher"
+msgstr "I(2)以上"
+
+msgid "No clear answer"
+msgstr "判断できない"
+
+msgid "First difference"
+msgstr "1階差"
+
+msgid "ADF"
+msgstr "ADF"
+
+msgid "Phillips-Perron Z(t)"
+msgstr "Phillips-Perron Z(t)"
+
+msgid "Share due to a shock in"
+msgstr "各ショックの寄与割合"
+
+msgid "At most 8 endogenous series."
+msgstr "内生系列は8個までです。"
+
+msgid "A variable cannot be both endogenous and exogenous."
+msgstr "同じ変数を内生と外生の両方にはできません。"
+
+msgid "The criterion chose no lags; a VAR(1) is estimated."
+msgstr "選択基準はラグ0を選びました。VAR(1)を推定します。"
+
+msgid "Smallest value at lag: FPE %d, AIC %d, HQIC %d, SBIC %d. All lags use the same %d observations."
+msgstr "値が最小となるラグ：FPE %d、AIC %d、HQIC %d、SBIC %d。すべてのラグで同じ%d観測を使います。"
+
+msgid "VAR(%d), estimated equation by equation from %s to %s. Standard errors and the residual covariance use T - m degrees of freedom."
+msgstr "VAR(%d)を%sから%sまで方程式ごとに推定しました。標準誤差と残差共分散の自由度はT - mです。"
+
+msgid "All moduli are below one: the VAR is stable."
+msgstr "すべての絶対値が1未満です。VARは安定です。"
+
+msgid "A modulus is one or more: the VAR is not stable."
+msgstr "絶対値が1以上のものがあります。VARは安定ではありません。"
+
+msgid "The VAR is not stable. Impulse responses and variance shares are unreliable: consider differences or the cointegration analysis."
+msgstr "VARが安定ではありません。インパルス応答と分散分解は信頼できません。階差か共和分分析を検討してください。"
+
+msgid "H0: no autocorrelation of the residuals at this lag."
+msgstr "帰無仮説：このラグで残差に自己相関がない。"
+
+msgid "The residuals are autocorrelated: consider more lags."
+msgstr "残差に自己相関があります。ラグの追加を検討してください。"
+
+msgid "All others"
+msgstr "他のすべて"
+
+msgid "H0: the lags of the excluded variable do not help to predict the equation's variable. This is predictive causality only."
+msgstr "帰無仮説：除外した変数のラグは、その式の変数の予測に役立たない。予測上の因果性を調べるものにすぎません。"
+
+msgid "Cholesky order:"
+msgstr "コレスキー順序："
+
+msgid "One standard deviation shocks, Cholesky order: %s."
+msgstr "1標準偏差のショック。コレスキー順序：%s。"
+
+msgid "Generalised responses to one standard deviation shocks; they do not depend on the order."
+msgstr "1標準偏差のショックに対する一般化応答です。順序に依存しません。"
+
+msgid "Shock:"
+msgstr "ショック："
+
+msgid "Share of forecast error variance"
+msgstr "予測誤差分散に占める割合"
+
+msgid "Shock"
+msgstr "ショック"

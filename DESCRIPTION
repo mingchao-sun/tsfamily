@@ -1,0 +1,17 @@
+Package: tsfamily
+Type: Package
+Title: Time Series Family for jamovi
+Version: 1.0.0
+Author: Mingchao Sun
+Maintainer: Mingchao Sun <mingchao.sun@hotmail.com>
+URL: https://github.com/mingchao-sun/tsfamily
+BugReports: https://github.com/mingchao-sun/tsfamily/issues
+Description: Econometric time series analysis in jamovi.
+License: GPL-3
+Encoding: UTF-8
+Imports:
+    jmvcore (>= 2.3.4),
+    R6,
+    ggplot2
+Suggests:
+    testthat

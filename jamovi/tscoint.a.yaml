@@ -1,0 +1,165 @@
+name: tscoint
+title: Cointegration and Error Correction
+jas: '1.2'
+version: 1.0.0
+menuGroup: TimeSeries
+menuSubgroup: Multiple Equations
+menuTitle: Cointegration
+menuSubtitle: Engle-Granger, Johansen and VECM, ARDL bounds
+options:
+- name: data
+  type: Data
+- name: series
+  title: Series (the first one is the dependent variable)
+  type: Variables
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: time
+  title: Time variable (optional)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: freq
+  title: Frequency
+  type: List
+  options:
+  - name: auto
+    title: Automatic
+  - name: annual
+    title: Annual
+  - name: quarterly
+    title: Quarterly
+  - name: monthly
+    title: Monthly
+  - name: weekly
+    title: Weekly
+  - name: daily
+    title: Daily (trading days)
+  - name: other
+    title: Other
+  default: auto
+- name: logs
+  title: Natural logarithm
+  type: Bool
+  default: false
+- name: eg
+  title: Engle-Granger test
+  type: Bool
+  default: true
+- name: egDet
+  title: Cointegrating regression
+  type: List
+  options:
+  - name: constant
+    title: Constant
+  - name: trend
+    title: Constant and trend
+  default: constant
+- name: lagMethod
+  title: Lags of the residual test
+  type: List
+  options:
+  - name: aic
+    title: AIC
+  - name: bic
+    title: BIC
+  - name: fixed
+    title: Fixed
+  default: aic
+- name: lag
+  title: Number of lags
+  type: Integer
+  default: 1
+  min: 0
+  max: 100
+- name: johansen
+  title: Johansen rank tests
+  type: Bool
+  default: true
+- name: lags
+  title: Lags of the VAR in levels
+  type: Integer
+  default: 2
+  min: 1
+  max: 24
+- name: joTrend
+  title: Deterministic terms
+  type: List
+  options:
+  - name: none
+    title: None
+  - name: rconstant
+    title: Restricted constant
+  - name: constant
+    title: Unrestricted constant
+  - name: rtrend
+    title: Restricted trend
+  default: constant
+- name: vecm
+  title: Vector error correction model
+  type: Bool
+  default: true
+- name: rank
+  title: Cointegrating rank (0 = from the trace test)
+  type: Integer
+  default: 0
+  min: 0
+  max: 7
+- name: ardl
+  title: ARDL bounds test
+  type: Bool
+  default: false
+- name: ardlCase
+  title: Bounds test case
+  type: List
+  options:
+  - name: c2
+    title: II. Restricted constant
+  - name: c3
+    title: III. Unrestricted constant
+  - name: c4
+    title: IV. Restricted trend
+  - name: c5
+    title: V. Unrestricted trend
+  default: c3
+- name: ardlLags
+  title: ARDL lag order
+  type: List
+  options:
+  - name: aic
+    title: AIC
+  - name: bic
+    title: BIC
+  - name: fixed
+    title: Fixed
+  default: aic
+- name: maxLag
+  title: Maximum lag
+  type: Integer
+  default: 4
+  min: 1
+  max: 12
+- name: ardlP
+  title: Lags of the dependent variable
+  type: Integer
+  default: 1
+  min: 1
+  max: 24
+- name: ardlQ
+  title: Lags of each regressor
+  type: Integer
+  default: 1
+  min: 0
+  max: 24
+- name: ecTable
+  title: Error correction form
+  type: Bool
+  default: true
+- name: plot
+  title: Plot of the cointegrating relations
+  type: Bool
+  default: false

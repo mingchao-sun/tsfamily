@@ -1,0 +1,177 @@
+name: tsdesc
+title: Series Check and Description
+jrs: '1.1'
+items:
+- name: timeInfo
+  title: Time Index
+  type: Table
+  refs:
+  - tsfamily
+  columns:
+  - name: item
+    title: ''
+    type: text
+  - name: value
+    title: Value
+    type: text
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+- name: overview
+  title: Series Overview
+  type: Table
+  rows: (series)
+  refs:
+  - tsfamily
+  columns:
+  - name: series
+    title: Series
+    type: text
+    content: ($key)
+  - name: n
+    title: Values
+    type: integer
+  - name: missing
+    title: Missing Inside
+    type: integer
+  - name: first
+    title: First Time
+    type: text
+  - name: last
+    title: Last Time
+    type: text
+  - name: mean
+    title: Mean
+    type: number
+  - name: sd
+    title: SD
+    type: number
+  - name: min
+    title: Minimum
+    type: number
+  - name: max
+    title: Maximum
+    type: number
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - diff
+  - seasonalDiff
+- name: gaps
+  title: Missing Periods and Values
+  type: Table
+  visible: false
+  refs:
+  - tsfamily
+  columns:
+  - name: where
+    title: Series
+    type: text
+  - name: what
+    title: Problem
+    type: text
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+- name: lb
+  title: Ljung-Box Test of No Autocorrelation
+  type: Table
+  rows: (series)
+  refs:
+  - tsfamily
+  columns:
+  - name: series
+    title: Series
+    type: text
+    content: ($key)
+  - name: lags
+    title: Lags
+    type: integer
+  - name: q
+    title: Q
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - diff
+  - seasonalDiff
+  - lbLags
+- name: acf
+  title: Autocorrelations
+  type: Table
+  visible: (acfTable)
+  refs:
+  - tsfamily
+  columns:
+  - name: series
+    title: Series
+    type: text
+    combineBelow: true
+  - name: lag
+    title: Lag
+    type: integer
+  - name: ac
+    title: ACF
+    type: number
+  - name: pac
+    title: PACF
+    type: number
+  - name: q
+    title: Q
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - diff
+  - seasonalDiff
+  - acfLags
+  - acfTable
+- name: tsPlot
+  title: Series
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotSeries
+  visible: (seriesPlot)
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - diff
+  - seasonalDiff
+  - seriesPlot
+- name: acfFig
+  title: Autocorrelation and Partial Autocorrelation
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotAcf
+  visible: (acfPlot)
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - diff
+  - seasonalDiff
+  - acfLags
+  - acfPlot

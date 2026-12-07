@@ -1,0 +1,109 @@
+name: tsreg
+title: Time Series Regression
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Dependent Variable
+    children:
+    - type: VariablesListBox
+      name: dep
+      isTarget: true
+      maxItemCount: 1
+  - type: TargetLayoutBox
+    label: Regressors
+    children:
+    - type: VariablesListBox
+      name: regs
+      isTarget: true
+  - type: TargetLayoutBox
+    label: Time Variable
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+- type: LayoutBox
+  margin: large
+  children:
+  - type: ComboBox
+    name: freq
+- type: CollapseBox
+  label: Model
+  collapsed: false
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: TextBox
+      name: yLags
+      label: Lags of the dependent variable
+      format: number
+    - type: TextBox
+      name: xLags
+      label: Lags of the regressors
+      format: number
+    - type: CheckBox
+      name: trend
+    - type: CheckBox
+      name: seasonal
+- type: CollapseBox
+  label: Inference
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: ComboBox
+      name: se
+    - type: TextBox
+      name: hacLags
+      label: Newey-West lags (0 = automatic)
+      format: number
+      enable: (se:hac)
+    - type: TextBox
+      name: ciWidth
+      label: Confidence level (%)
+      format: number
+    - type: CheckBox
+      name: longRun
+- type: CollapseBox
+  label: Diagnostics
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: diagnostics
+    - type: TextBox
+      name: testLags
+      label: Lags of the tests
+      format: number
+      enable: (diagnostics)
+- type: CollapseBox
+  label: Plots
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: cusum
+- type: CollapseBox
+  label: Save
+  collapsed: true
+  children:
+  - type: Output
+    name: resid
+  - type: Output
+    name: fitted

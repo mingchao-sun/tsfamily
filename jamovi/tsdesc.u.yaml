@@ -1,0 +1,76 @@
+name: tsdesc
+title: Series Check and Description
+jus: '3.0'
+stage: 0
+compilerMode: tame
+children:
+- type: VariableSupplier
+  persistentItems: false
+  permitted:
+  - numeric
+  - factor
+  - id
+  stretchFactor: 1
+  children:
+  - type: TargetLayoutBox
+    label: Series
+    children:
+    - type: VariablesListBox
+      name: series
+      isTarget: true
+  - type: TargetLayoutBox
+    label: Time Variable
+    children:
+    - type: VariablesListBox
+      name: time
+      isTarget: true
+      maxItemCount: 1
+- type: LayoutBox
+  margin: large
+  children:
+  - type: ComboBox
+    name: freq
+  - type: CheckBox
+    name: logs
+- type: CollapseBox
+  label: Transformation
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: TextBox
+      name: diff
+      label: Ordinary differences
+      format: number
+    - type: CheckBox
+      name: seasonalDiff
+- type: CollapseBox
+  label: Autocorrelation
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: TextBox
+      name: lbLags
+      label: Ljung-Box lags (0 = automatic)
+      format: number
+    - type: CheckBox
+      name: acfTable
+    - type: TextBox
+      name: acfLags
+      label: Lags shown (0 = automatic)
+      format: number
+      enable: (acfTable || acfPlot)
+- type: CollapseBox
+  label: Plots
+  collapsed: true
+  children:
+  - type: LayoutBox
+    margin: large
+    children:
+    - type: CheckBox
+      name: seriesPlot
+    - type: CheckBox
+      name: acfPlot

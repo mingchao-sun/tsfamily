@@ -1,0 +1,116 @@
+name: tsits
+title: Interrupted Time Series
+jas: '1.2'
+version: 1.0.0
+menuGroup: TimeSeries
+menuSubgroup: Policy Evaluation
+menuTitle: Interrupted Time Series
+menuSubtitle: Segmented regression with an optional control series
+options:
+- name: data
+  type: Data
+- name: dep
+  title: Outcome series
+  type: Variable
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: time
+  title: Time variable (optional)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: freq
+  title: Frequency
+  type: List
+  options:
+  - name: auto
+    title: Automatic
+  - name: annual
+    title: Annual
+  - name: quarterly
+    title: Quarterly
+  - name: monthly
+    title: Monthly
+  - name: weekly
+    title: Weekly
+  - name: daily
+    title: Daily (trading days)
+  - name: other
+    title: Other
+  default: auto
+- name: control
+  title: Control series (optional)
+  type: Variable
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: start
+  title: First period of the intervention
+  type: String
+  default: ''
+- name: level
+  title: Level change
+  type: Bool
+  default: true
+- name: slope
+  title: Slope change
+  type: Bool
+  default: true
+- name: seasonal
+  title: Seasonal dummies
+  type: Bool
+  default: false
+- name: errors
+  title: Errors
+  type: List
+  options:
+  - name: hac
+    title: Newey-West (HAC)
+  - name: ar1
+    title: AR(1), Prais-Winsten
+  - name: classical
+    title: Independent
+  default: hac
+- name: hacLags
+  title: Newey-West lags (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 200
+- name: ciWidth
+  title: Confidence level
+  type: Number
+  default: 95
+  min: 50
+  max: 99.9
+- name: horizon
+  title: Report the effect after this many periods
+  type: Integer
+  default: 12
+  min: 1
+  max: 10000
+- name: diagnostics
+  title: Residual diagnostics
+  type: Bool
+  default: true
+- name: testLags
+  title: Lags of the autocorrelation test
+  type: Integer
+  default: 1
+  min: 1
+  max: 52
+- name: plot
+  title: Series plot with counterfactual
+  type: Bool
+  default: true
+- name: resid
+  title: Residuals
+  type: Output
+- name: fitted
+  title: Fitted values
+  type: Output

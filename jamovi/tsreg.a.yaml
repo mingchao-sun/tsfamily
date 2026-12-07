@@ -1,0 +1,118 @@
+name: tsreg
+title: Time Series Regression
+jas: '1.2'
+version: 1.0.0
+menuGroup: TimeSeries
+menuSubgroup: Single Equation
+menuTitle: Time Series Regression
+menuSubtitle: Distributed lags, ADL and Newey-West errors
+options:
+- name: data
+  type: Data
+- name: dep
+  title: Dependent variable
+  type: Variable
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: time
+  title: Time variable (optional)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: freq
+  title: Frequency
+  type: List
+  options:
+  - name: auto
+    title: Automatic
+  - name: annual
+    title: Annual
+  - name: quarterly
+    title: Quarterly
+  - name: monthly
+    title: Monthly
+  - name: weekly
+    title: Weekly
+  - name: daily
+    title: Daily (trading days)
+  - name: other
+    title: Other
+  default: auto
+- name: regs
+  title: Regressors
+  type: Variables
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: yLags
+  title: Lags of the dependent variable
+  type: Integer
+  default: 0
+  min: 0
+  max: 24
+- name: xLags
+  title: Lags of the regressors
+  type: Integer
+  default: 0
+  min: 0
+  max: 24
+- name: trend
+  title: Linear trend
+  type: Bool
+  default: false
+- name: seasonal
+  title: Seasonal dummies
+  type: Bool
+  default: false
+- name: se
+  title: Standard errors
+  type: List
+  options:
+  - name: classical
+    title: Classical
+  - name: hc1
+    title: Heteroskedasticity-robust (HC1)
+  - name: hac
+    title: Newey-West (HAC)
+  default: hac
+- name: hacLags
+  title: Newey-West lags (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 200
+- name: ciWidth
+  title: Confidence level
+  type: Number
+  default: 95
+  min: 50
+  max: 99.9
+- name: longRun
+  title: Long-run multipliers
+  type: Bool
+  default: true
+- name: diagnostics
+  title: Residual diagnostics
+  type: Bool
+  default: true
+- name: testLags
+  title: Lags of the autocorrelation and ARCH tests
+  type: Integer
+  default: 1
+  min: 1
+  max: 52
+- name: cusum
+  title: CUSUM plot
+  type: Bool
+  default: false
+- name: resid
+  title: Residuals
+  type: Output
+- name: fitted
+  title: Fitted values
+  type: Output

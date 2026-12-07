@@ -1,0 +1,190 @@
+name: tsits
+title: Interrupted Time Series
+jrs: '1.1'
+items:
+- name: coef
+  title: Segmented Regression
+  type: Table
+  refs:
+  - tsfamily
+  - bernal2017
+  - linden2015
+  - newey1987
+  columns:
+  - name: series
+    title: Series
+    type: text
+    combineBelow: true
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - dep
+  - control
+  - time
+  - freq
+  - start
+  - level
+  - slope
+  - seasonal
+  - errors
+  - hacLags
+  - ciWidth
+- name: effects
+  title: Effect of the Intervention
+  type: Table
+  refs:
+  - tsfamily
+  columns:
+  - name: series
+    title: Series
+    type: text
+    combineBelow: true
+  - name: when
+    title: When
+    type: text
+  - name: period
+    title: Period
+    type: text
+  - name: est
+    title: Effect
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - dep
+  - control
+  - time
+  - freq
+  - start
+  - level
+  - slope
+  - seasonal
+  - errors
+  - hacLags
+  - ciWidth
+  - horizon
+- name: diag
+  title: Residual Diagnostics
+  type: Table
+  visible: (diagnostics)
+  refs:
+  - tsfamily
+  columns:
+  - name: series
+    title: Series
+    type: text
+  - name: n
+    title: N
+    type: integer
+  - name: pre
+    title: Before
+    type: integer
+  - name: post
+    title: After
+    type: integer
+  - name: rho
+    title: AR(1) ρ
+    type: number
+  - name: dw
+    title: Durbin-Watson
+    type: number
+  - name: bg
+    title: Breusch-Godfrey χ²
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - dep
+  - control
+  - time
+  - freq
+  - start
+  - level
+  - slope
+  - seasonal
+  - errors
+  - diagnostics
+  - testLags
+- name: itsPlot
+  title: Observed, Fitted and Counterfactual
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotIts
+  visible: (plot)
+  clearWith:
+  - dep
+  - control
+  - time
+  - freq
+  - start
+  - level
+  - slope
+  - seasonal
+  - errors
+  - plot
+- name: resid
+  title: Residuals
+  type: Output
+  varTitle: Residuals (interrupted time series)
+  varDescription: Residuals of the segmented regression of the outcome
+  measureType: continuous
+  clearWith:
+  - dep
+  - control
+  - time
+  - freq
+  - start
+  - level
+  - slope
+  - seasonal
+  - errors
+- name: fitted
+  title: Fitted values
+  type: Output
+  varTitle: Fitted (interrupted time series)
+  varDescription: Fitted values of the segmented regression of the outcome
+  measureType: continuous
+  clearWith:
+  - dep
+  - control
+  - time
+  - freq
+  - start
+  - level
+  - slope
+  - seasonal
+  - errors

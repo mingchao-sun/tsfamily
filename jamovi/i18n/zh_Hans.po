@@ -1,0 +1,1301 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-08 00:00:00+0900\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+"Language: zh_Hans\n"
+
+msgid "1%"
+msgstr "1%"
+
+msgid "10%"
+msgstr "10%"
+
+msgid "200 periods; x is a random walk and y = 1 + 2x + stationary noise."
+msgstr "200期；x为随机游走，y = 1 + 2x + 平稳噪声。"
+
+msgid "5%"
+msgstr "5%"
+
+msgid "96 months with a level change of -5 and a slope change of 0.2 from observation 61."
+msgstr "96个月，从第61个观测起水平变化-5、斜率变化0.2。"
+
+msgid "ACF"
+msgstr "ACF"
+
+msgid "ACF and PACF plot"
+msgstr "ACF与PACF图"
+
+msgid "ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews"
+msgstr "ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews"
+
+msgid "Adjusted R²"
+msgstr "调整R²"
+
+msgid "After"
+msgstr "干预后"
+
+msgid "AIC"
+msgstr "AIC"
+
+msgid "Also test the first difference"
+msgstr "同时检验一阶差分"
+
+msgid "Annual"
+msgstr "年度"
+
+msgid "Annual US series, 1860-1988 (extended Nelson-Plosser data, urca package). All series except interest are natural logarithms. Time variable year."
+msgstr "美国年度序列，1860–1988年（扩展的Nelson-Plosser数据，urca包）。除interest外均为自然对数。时间变量为year。"
+
+msgid "AR(1) ρ"
+msgstr "AR(1) ρ"
+
+msgid "AR(1), Prais-Winsten"
+msgstr "AR(1)，Prais-Winsten"
+
+msgid "ARDL bounds test"
+msgstr "ARDL边界检验"
+
+msgid "ARDL Bounds Test"
+msgstr "ARDL边界检验"
+
+msgid "ARDL Error Correction Form"
+msgstr "ARDL误差修正形式"
+
+msgid "ARDL lag order"
+msgstr "ARDL滞后阶数"
+
+msgid "ARDL Long-Run Coefficients"
+msgstr "ARDL长期系数"
+
+msgid "Augmented Dickey-Fuller"
+msgstr "增广Dickey-Fuller（ADF）"
+
+msgid "Autocorrelation"
+msgstr "自相关"
+
+msgid "Autocorrelation and Partial Autocorrelation"
+msgstr "自相关与偏自相关"
+
+msgid "Autocorrelation table"
+msgstr "自相关表"
+
+msgid "Autocorrelations"
+msgstr "自相关系数"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Bandwidth for PP and KPSS (0 = automatic)"
+msgstr "PP与KPSS的带宽（0 = 自动）"
+
+msgid "Before"
+msgstr "干预前"
+
+msgid "BIC"
+msgstr "BIC"
+
+msgid "Bootstrap intervals"
+msgstr "自助法区间"
+
+msgid "Bootstrap replications"
+msgstr "自助抽样次数"
+
+msgid "Bounds test case"
+msgstr "边界检验情形"
+
+msgid "Break"
+msgstr "突变点"
+
+msgid "Breusch-Godfrey χ²"
+msgstr "Breusch-Godfrey χ²"
+
+msgid "Canadian labour market"
+msgstr "加拿大劳动力市场"
+
+msgid "Classical"
+msgstr "经典"
+
+msgid "Coefficients"
+msgstr "系数"
+
+msgid "Cointegrating rank (0 = from the trace test)"
+msgstr "协整秩（0 = 由迹检验决定）"
+
+msgid "Cointegrating regression"
+msgstr "协整回归的确定性项"
+
+msgid "Cointegrating Relations"
+msgstr "协整关系"
+
+msgid "Cointegrating Vectors (β)"
+msgstr "协整向量（β）"
+
+msgid "Cointegration"
+msgstr "协整"
+
+msgid "Cointegration and Error Correction"
+msgstr "协整与误差修正"
+
+msgid "Confidence level"
+msgstr "置信水平"
+
+msgid "Confidence level (%)"
+msgstr "置信水平（%）"
+
+msgid "Constant"
+msgstr "常数项"
+
+msgid "Constant and trend"
+msgstr "常数项和趋势"
+
+msgid "Control series (optional)"
+msgstr "对照序列（可选）"
+
+msgid "Control Series (Optional)"
+msgstr "对照序列（可选）"
+
+msgid "Critical Values"
+msgstr "临界值"
+
+msgid "Cumulative responses"
+msgstr "累积响应"
+
+msgid "CUSUM plot"
+msgstr "CUSUM图"
+
+msgid "Daily (trading days)"
+msgstr "日度（交易日）"
+
+msgid "Daily closing prices 1991-1998 (business days). Time variable day (running number)."
+msgstr "每日收盘价，1991–1998年（交易日）。时间变量为day（序号）。"
+
+msgid "Danish money demand"
+msgstr "丹麦货币需求"
+
+msgid "Dependent variable"
+msgstr "被解释变量"
+
+msgid "Dependent Variable"
+msgstr "被解释变量"
+
+msgid "Deterministic terms"
+msgstr "确定性项"
+
+msgid "df"
+msgstr "df"
+
+msgid "DF-GLS"
+msgstr "DF-GLS"
+
+msgid "df1"
+msgstr "df1"
+
+msgid "df2"
+msgstr "df2"
+
+msgid "Diagnostics"
+msgstr "诊断"
+
+msgid "Distributed lags, ADL and Newey-West errors"
+msgstr "分布滞后、ADL与Newey-West标准误"
+
+msgid "Durbin-Watson"
+msgstr "Durbin-Watson"
+
+msgid "Econometric time series analysis: series checks, unit root tests, time series regression, vector autoregression, cointegration and interrupted time series."
+msgstr "计量时间序列分析：序列检查、单位根检验、时间序列回归、向量自回归、协整和中断时间序列分析。"
+
+msgid "Effect"
+msgstr "效应"
+
+msgid "Effect after this many periods"
+msgstr "若干期后的效应"
+
+msgid "Effect of the Intervention"
+msgstr "干预效应"
+
+msgid "Eigenvalue"
+msgstr "特征值"
+
+msgid "Endogenous Series"
+msgstr "内生序列"
+
+msgid "Endogenous series (their order is the Cholesky order)"
+msgstr "内生序列（排列顺序即Cholesky顺序）"
+
+msgid "Engle-Granger"
+msgstr "Engle-Granger"
+
+msgid "Engle-Granger Cointegrating Regression"
+msgstr "Engle-Granger协整回归"
+
+msgid "Engle-Granger test"
+msgstr "Engle-Granger检验"
+
+msgid "Engle-Granger Test (ADF on the Residuals)"
+msgstr "Engle-Granger检验（残差ADF）"
+
+msgid "Engle-Granger, Johansen and VECM, ARDL bounds"
+msgstr "Engle-Granger、Johansen与VECM、ARDL边界检验"
+
+msgid "Equation"
+msgstr "方程"
+
+msgid "Equations"
+msgstr "方程汇总"
+
+msgid "Error Correction Equations"
+msgstr "误差修正方程"
+
+msgid "Error correction form"
+msgstr "误差修正形式"
+
+msgid "Errors"
+msgstr "误差"
+
+msgid "Estimate"
+msgstr "估计值"
+
+msgid "Estimates and Tests"
+msgstr "估计与检验"
+
+msgid "European stock indices"
+msgstr "欧洲股票指数"
+
+msgid "Excluded"
+msgstr "被排除变量"
+
+msgid "Exogenous variables"
+msgstr "外生变量"
+
+msgid "Exogenous Variables"
+msgstr "外生变量"
+
+msgid "First Difference"
+msgstr "一阶差分"
+
+msgid "First differences"
+msgstr "一阶差分"
+
+msgid "First Period"
+msgstr "起始时期"
+
+msgid "First period of the intervention"
+msgstr "干预开始时期"
+
+msgid "First Time"
+msgstr "起始时间"
+
+msgid "Fitted values"
+msgstr "拟合值"
+
+msgid "Fixed"
+msgstr "固定"
+
+msgid "Forecast Error Variance Decomposition"
+msgstr "预测误差方差分解"
+
+msgid "Form"
+msgstr "形式"
+
+msgid "FPE"
+msgstr "FPE"
+
+msgid "Frequency"
+msgstr "频率"
+
+msgid "Generalised"
+msgstr "广义"
+
+msgid "Granger causality"
+msgstr "格兰杰因果"
+
+msgid "Granger Causality"
+msgstr "格兰杰因果检验"
+
+msgid "H0"
+msgstr "H0"
+
+msgid "Heteroskedasticity-robust (HC1)"
+msgstr "异方差稳健（HC1）"
+
+msgid "Horizon"
+msgstr "期数"
+
+msgid "HQIC"
+msgstr "HQIC"
+
+msgid "I(0)"
+msgstr "I(0)"
+
+msgid "I(1)"
+msgstr "I(1)"
+
+msgid "II. Restricted constant"
+msgstr "II．受限常数项"
+
+msgid "III. Unrestricted constant"
+msgstr "III．不受限常数项"
+
+msgid "Impulse"
+msgstr "冲击变量"
+
+msgid "Impulse response plot"
+msgstr "脉冲响应图"
+
+msgid "Impulse response table"
+msgstr "脉冲响应表"
+
+msgid "Impulse responses"
+msgstr "脉冲响应类型"
+
+msgid "Impulse Responses"
+msgstr "脉冲响应"
+
+msgid "Independent"
+msgstr "独立"
+
+msgid "Inference"
+msgstr "统计推断"
+
+msgid "Intercept"
+msgstr "截距"
+
+msgid "Intercept and trend"
+msgstr "截距和趋势"
+
+msgid "Interrupted Time Series"
+msgstr "中断时间序列分析"
+
+msgid "IV. Restricted trend"
+msgstr "IV．受限趋势"
+
+msgid "Johansen and VECM"
+msgstr "Johansen与VECM"
+
+msgid "Johansen rank tests"
+msgstr "Johansen秩检验"
+
+msgid "Johansen Tests of the Cointegrating Rank"
+msgstr "Johansen协整秩检验"
+
+msgid "KPSS"
+msgstr "KPSS"
+
+msgid "Lag"
+msgstr "滞后阶数"
+
+msgid "Lag order"
+msgstr "滞后阶数"
+
+msgid "Lag Order Selection"
+msgstr "滞后阶数选择"
+
+msgid "Lag order statistics"
+msgstr "滞后阶数选择统计量"
+
+msgid "Lag order, Granger causality, impulse responses"
+msgstr "滞后阶数、格兰杰因果、脉冲响应"
+
+msgid "Lag selection"
+msgstr "滞后阶数选择"
+
+msgid "Lagrange Multiplier Test of Residual Autocorrelation"
+msgstr "残差自相关LM检验"
+
+msgid "Lags"
+msgstr "滞后阶数"
+
+msgid "Lags and Bandwidth"
+msgstr "滞后阶数与带宽"
+
+msgid "Lags of each regressor"
+msgstr "各解释变量滞后阶数"
+
+msgid "Lags of the autocorrelation and ARCH tests"
+msgstr "自相关与ARCH检验的滞后阶数"
+
+msgid "Lags of the autocorrelation test"
+msgstr "自相关检验滞后阶数"
+
+msgid "Lags of the dependent variable"
+msgstr "被解释变量滞后阶数"
+
+msgid "Lags of the regressors"
+msgstr "解释变量滞后阶数"
+
+msgid "Lags of the residual test"
+msgstr "残差检验滞后阶数"
+
+msgid "Lags of the test"
+msgstr "检验滞后阶数"
+
+msgid "Lags of the tests"
+msgstr "检验滞后阶数"
+
+msgid "Lags of the VAR in levels"
+msgstr "水平值VAR的滞后阶数"
+
+msgid "Lags shown (0 = automatic)"
+msgstr "显示阶数（0 = 自动）"
+
+msgid "Last Period"
+msgstr "结束时期"
+
+msgid "Last Time"
+msgstr "结束时间"
+
+msgid "Level"
+msgstr "水平值"
+
+msgid "Level change"
+msgstr "水平变化"
+
+msgid "Linear trend"
+msgstr "线性趋势"
+
+msgid "Ljung-Box lags (0 = automatic)"
+msgstr "Ljung-Box滞后阶数（0 = 自动）"
+
+msgid "Ljung-Box Test of No Autocorrelation"
+msgstr "Ljung-Box检验（无自相关）"
+
+msgid "Log-Likelihood"
+msgstr "对数似然"
+
+msgid "Long-run multipliers"
+msgstr "长期乘数"
+
+msgid "Long-Run Multipliers"
+msgstr "长期乘数"
+
+msgid "Lower"
+msgstr "下限"
+
+msgid "LR"
+msgstr "LR"
+
+msgid "Maximum"
+msgstr "最大值"
+
+msgid "Maximum Eigenvalue"
+msgstr "最大特征值"
+
+msgid "Maximum lag"
+msgstr "最大滞后阶数"
+
+msgid "Maximum lag (0 = automatic)"
+msgstr "最大滞后阶数（0 = 自动）"
+
+msgid "Maximum lag for the selection (0 = automatic)"
+msgstr "选择所用最大阶数（0 = 自动）"
+
+msgid "Mean"
+msgstr "均值"
+
+msgid "Minimum"
+msgstr "最小值"
+
+msgid "Missing Inside"
+msgstr "内部缺失"
+
+msgid "Missing Periods and Values"
+msgstr "缺失的时期与数值"
+
+msgid "Model"
+msgstr "模型"
+
+msgid "Modulus"
+msgstr "模"
+
+msgid "Monthly"
+msgstr "月度"
+
+msgid "Monthly data, 1969-1984. Time variable month; law = 1 once seat belts were compulsory."
+msgstr "月度数据，1969–1984年。时间变量为month；安全带强制佩戴后law = 1。"
+
+msgid "Multiple Equations"
+msgstr "多方程"
+
+msgid "Natural logarithm"
+msgstr "自然对数"
+
+msgid "Nelson and Plosser macroeconomic series"
+msgstr "Nelson-Plosser宏观经济序列"
+
+msgid "Newey-West (HAC)"
+msgstr "Newey-West（HAC）"
+
+msgid "Newey-West lags (0 = automatic)"
+msgstr "Newey-West滞后阶数（0 = 自动）"
+
+msgid "None"
+msgstr "无"
+
+msgid "Number of lags"
+msgstr "滞后阶数"
+
+msgid "Observed, Fitted and Counterfactual"
+msgstr "观测值、拟合值与反事实"
+
+msgid "Ordinary differences"
+msgstr "普通差分次数"
+
+msgid "Orthogonalised (Cholesky)"
+msgstr "正交化（Cholesky）"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Outcome series"
+msgstr "结果序列"
+
+msgid "Outcome Series"
+msgstr "结果序列"
+
+msgid "PACF"
+msgstr "PACF"
+
+msgid "Period"
+msgstr "时期"
+
+msgid "Phillips-Perron"
+msgstr "Phillips-Perron"
+
+msgid "Plot of the cointegrating relations"
+msgstr "协整关系图"
+
+msgid "Plots"
+msgstr "图形"
+
+msgid "Points to"
+msgstr "指向"
+
+msgid "Policy Evaluation"
+msgstr "政策评估"
+
+msgid "Preliminary"
+msgstr "预备分析"
+
+msgid "Problem"
+msgstr "问题"
+
+msgid "Quarterly"
+msgstr "季度"
+
+msgid "Quarterly Danish data, 1974Q1-1987Q3 (urca package). Time variable quarter."
+msgstr "丹麦季度数据，1974Q1–1987Q3（urca包）。时间变量为quarter。"
+
+msgid "Quarterly data 1980Q1-2000Q4 (vars package). e employment, prod labour productivity, rw real wage, U unemployment rate."
+msgstr "季度数据，1980Q1–2000Q4（vars包）。e就业，prod劳动生产率，rw实际工资，U失业率。"
+
+msgid "R²"
+msgstr "R²"
+
+msgid "Random seed"
+msgstr "随机种子"
+
+msgid "Rank"
+msgstr "秩"
+
+msgid "Rank (0 = from the trace test)"
+msgstr "秩（0 = 由迹检验决定）"
+
+msgid "Recursive CUSUM"
+msgstr "递归CUSUM"
+
+msgid "Regressors"
+msgstr "解释变量"
+
+msgid "Report the effect after this many periods"
+msgstr "报告若干期后的效应"
+
+msgid "Residual autocorrelation"
+msgstr "残差自相关"
+
+msgid "Residual diagnostics"
+msgstr "残差诊断"
+
+msgid "Residual Diagnostics"
+msgstr "残差诊断"
+
+msgid "Residual SD"
+msgstr "残差标准差"
+
+msgid "Residuals"
+msgstr "残差"
+
+msgid "Response"
+msgstr "响应变量"
+
+msgid "Restricted constant"
+msgstr "受限常数项"
+
+msgid "Restricted trend"
+msgstr "受限趋势"
+
+msgid "Result at 5%"
+msgstr "5%水平结论"
+
+msgid "RMSE"
+msgstr "RMSE"
+
+msgid "Road casualties and the seat belt law (UK)"
+msgstr "道路伤亡与安全带法（英国）"
+
+msgid "Root"
+msgstr "根"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "SBIC"
+msgstr "SBIC"
+
+msgid "SD"
+msgstr "标准差"
+
+msgid "SE"
+msgstr "标准误"
+
+msgid "Seasonal difference"
+msgstr "季节差分"
+
+msgid "Seasonal dummies"
+msgstr "季节虚拟变量"
+
+msgid "Segmented Regression"
+msgstr "分段回归"
+
+msgid "Segmented regression with an optional control series"
+msgstr "分段回归（可加对照序列）"
+
+msgid "Series"
+msgstr "序列"
+
+msgid "Series (the first one is the dependent variable)"
+msgstr "序列（第一个为被解释变量）"
+
+msgid "Series Check"
+msgstr "序列检查"
+
+msgid "Series Check and Description"
+msgstr "序列检查与描述"
+
+msgid "Series Overview"
+msgstr "序列概况"
+
+msgid "Series plot"
+msgstr "序列图"
+
+msgid "Series plot with counterfactual"
+msgstr "含反事实的序列图"
+
+msgid "Simulated cointegrated series"
+msgstr "协整序列模拟数据"
+
+msgid "Simulated interrupted time series"
+msgstr "中断时间序列模拟数据"
+
+msgid "Single Equation"
+msgstr "单方程"
+
+msgid "Slope change"
+msgstr "斜率变化"
+
+msgid "Stability"
+msgstr "稳定性"
+
+msgid "Stability (Companion Matrix Eigenvalues)"
+msgstr "稳定性（伴随矩阵特征值）"
+
+msgid "Standard errors"
+msgstr "标准误"
+
+msgid "Statistic"
+msgstr "统计量"
+
+msgid "Summary"
+msgstr "汇总"
+
+msgid "Term"
+msgstr "项"
+
+msgid "Test"
+msgstr "检验"
+
+msgid "Test up to lag"
+msgstr "检验至第几阶"
+
+msgid "Tests"
+msgstr "检验"
+
+msgid "Time Index"
+msgstr "时间索引"
+
+msgid "Time Series Family"
+msgstr "时间序列分析系列"
+
+msgid "Time Series Regression"
+msgstr "时间序列回归"
+
+msgid "Time Variable"
+msgstr "时间变量"
+
+msgid "Time variable (optional)"
+msgstr "时间变量（可选）"
+
+msgid "Time variable, missing values and autocorrelation"
+msgstr "时间变量、缺失值与自相关"
+
+msgid "TimeSeries"
+msgstr "时间序列"
+
+msgid "Trace"
+msgstr "迹"
+
+msgid "Transformation"
+msgstr "变换"
+
+msgid "Trend"
+msgstr "趋势"
+
+msgid "Trimming"
+msgstr "截尾比例"
+
+msgid "Unit Root and Stationarity Tests"
+msgstr "单位根与平稳性检验"
+
+msgid "Unit Root Tests"
+msgstr "单位根检验"
+
+msgid "Unrestricted constant"
+msgstr "不受限常数项"
+
+msgid "Upper"
+msgstr "上限"
+
+msgid "V. Unrestricted trend"
+msgstr "V．不受限趋势"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Values"
+msgstr "观测数"
+
+msgid "Variable"
+msgstr "变量"
+
+msgid "Variance Decomposition"
+msgstr "方差分解"
+
+msgid "Variance decomposition plot"
+msgstr "方差分解图"
+
+msgid "Variance decomposition table"
+msgstr "方差分解表"
+
+msgid "Vector Autoregression"
+msgstr "向量自回归（VAR）"
+
+msgid "Vector error correction model"
+msgstr "向量误差修正模型"
+
+msgid "Weekly"
+msgstr "周度"
+
+msgid "When"
+msgstr "时点"
+
+msgid "Zivot-Andrews"
+msgstr "Zivot-Andrews"
+
+msgid "Zivot-Andrews break in"
+msgstr "Zivot-Andrews突变形式"
+
+msgid "Zivot-Andrews trimming"
+msgstr "Zivot-Andrews截尾比例"
+
+msgid "Error correction %s"
+msgstr "误差修正项%s"
+
+msgid "Season %s"
+msgstr "季节%s"
+
+msgid "%1$s (lag %2$s)"
+msgstr "%1$s（滞后%2$s期）"
+
+msgid "No time variable: the rows are taken as consecutive periods in their current order."
+msgstr "未指定时间变量：按现有行顺序视为连续时期。"
+
+msgid "The rows were not in time order; they were sorted by the time variable for the analysis (the data set is unchanged)."
+msgstr "数据行未按时间排序；分析时已按时间变量排序（数据表未改动）。"
+
+msgid "The observations are treated as one sequence; calendar gaps are not checked for this frequency."
+msgstr "观测被视为一条序列；该频率下不检查日历间隔。"
+
+msgid "%s%% Confidence Interval"
+msgstr "%s%% 置信区间"
+
+msgid "Seasonal dummies need quarterly, monthly, weekly or daily data (set the frequency)."
+msgstr "季节虚拟变量需要季度、月度、周度或日度数据（请设置频率）。"
+
+msgid "The Engle-Granger test allows at most 5 regressors."
+msgstr "Engle-Granger检验最多支持5个解释变量。"
+
+msgid "The VECM needs at least one lag in levels."
+msgstr "VECM需要水平值至少滞后一阶。"
+
+msgid "Too few observations for this number of series and lags."
+msgstr "观测数不足以支持当前序列个数和滞后阶数。"
+
+msgid "The levels of the series are collinear."
+msgstr "序列水平值之间共线。"
+
+msgid "The cointegrating rank must be between 1 and %d."
+msgstr "协整秩须在1到%d之间。"
+
+msgid "Too many lag combinations (%d). Reduce the maximum lag."
+msgstr "滞后组合过多（%d）。请减小最大滞后阶数。"
+
+msgid "Too few observations for a maximum lag of %d."
+msgstr "观测数不足以支持最大滞后%d阶。"
+
+msgid "Too few observations (%d) for %d coefficients."
+msgstr "观测数（%d）不足以估计%d个系数。"
+
+msgid "The estimated autocorrelation of the errors is outside (-1, 1); the series may have a unit root."
+msgstr "误差自相关估计值超出(-1, 1)；序列可能存在单位根。"
+
+msgid "The time variable mixes formats: '%s' does not look like '%s'."
+msgstr "时间变量格式混杂：'%s'与'%s'格式不同。"
+
+msgid "Decimal time values such as '%s' are not supported. Use labels like 2020-01, 2020Q1 or 2020-01-31."
+msgstr "不支持'%s'这样的小数时间值。请使用2020-01、2020Q1或2020-01-31这类写法。"
+
+msgid "The time value '%s' is not recognised. Supported: 2020, 2020-01, 2020M01, 2020Q1, 2020-01-31, 2020/1/31."
+msgstr "无法识别时间值'%s'。支持：2020、2020-01、2020M01、2020Q1、2020-01-31、2020/1/31。"
+
+msgid "The frequency '%s' does not fit time values like '%s'. Choose Automatic."
+msgstr "频率'%s'与'%s'这类时间值不符。请选择“自动”。"
+
+msgid "'%s' is not a valid time value."
+msgstr "'%s'不是有效的时间值。"
+
+msgid "'%s' is not a valid date."
+msgstr "'%s'不是有效日期。"
+
+msgid "The series have no values."
+msgstr "序列没有任何数值。"
+
+msgid "The time variable is empty in row %d although the series have values there."
+msgstr "第%d行序列有值，但时间变量为空。"
+
+msgid "The time variable has no values."
+msgstr "时间变量没有任何值。"
+
+msgid "The time period '%s' occurs more than once. Each period may appear only once (panel data are not supported)."
+msgstr "时期'%s'出现不止一次。每个时期只能出现一次（不支持面板数据）。"
+
+msgid "The time values are not evenly spaced. Set the frequency to Other."
+msgstr "时间值间隔不均匀。请将频率设为“其他”。"
+
+msgid "Periods are missing from the data: %d after '%s'. Add the rows or check the frequency."
+msgstr "数据缺期：'%2$s'之后缺%1$d期。请补充行或检查频率。"
+
+msgid "'%s' has %d missing value(s) inside the series, the first at '%s'. They cannot be skipped without changing the lags."
+msgstr "'%s'序列内部有%d个缺失值，第一个在'%s'。跳过它们会改变滞后含义，无法继续。"
+
+msgid "The variables have no period in common."
+msgstr "各变量没有共同的时期。"
+
+msgid "The logarithm needs positive values; '%s' has values of zero or less."
+msgstr "取对数需要正值；'%s'含有小于等于零的值。"
+
+msgid "'%s' is too short for the requested differences."
+msgstr "'%s'太短，无法做所设的差分。"
+
+msgid "A seasonal difference needs quarterly, monthly, weekly or daily data (set the frequency)."
+msgstr "季节差分需要季度、月度、周度或日度数据（请设置频率）。"
+
+msgid "The regression is singular: a variable is constant or repeats other variables."
+msgstr "回归矩阵奇异：某变量为常数或与其他变量重复。"
+
+msgid "Too few observations for %d lag(s)."
+msgstr "观测数不足以支持%d阶滞后。"
+
+msgid "DF-GLS needs a constant or a trend."
+msgstr "DF-GLS需要常数项或趋势。"
+
+msgid "Too few observations for the Phillips-Perron test."
+msgstr "观测数不足以做Phillips-Perron检验。"
+
+msgid "KPSS needs a constant or a trend."
+msgstr "KPSS需要常数项或趋势。"
+
+msgid "Too few observations for the Zivot-Andrews test."
+msgstr "观测数不足以做Zivot-Andrews检验。"
+
+msgid "Too few observations (%d) for %d coefficients in each equation."
+msgstr "观测数（%d）不足以估计每个方程的%d个系数。"
+
+msgid "The regressors of the VAR are collinear: check for constant or duplicated series."
+msgstr "VAR的解释变量共线：请检查是否有常数或重复的序列。"
+
+msgid "The residual covariance matrix is singular: some series are exact combinations of others."
+msgstr "残差协方差矩阵奇异：某些序列是其他序列的精确组合。"
+
+msgid "F (levels jointly zero)"
+msgstr "F（水平项联合为零）"
+
+msgid "t (adjustment zero)"
+msgstr "t（调整系数为零）"
+
+msgid "At most 8 series."
+msgstr "序列最多8个。"
+
+msgid "Cointegration analysis needs at least 30 observations."
+msgstr "协整分析至少需要30个观测。"
+
+msgid "These methods assume series that are I(1) (ARDL: I(0) or I(1), never I(2)): check them with the unit root tests."
+msgstr "这些方法假定序列为I(1)（ARDL：I(0)或I(1)，但不能是I(2)）：请用单位根检验确认。"
+
+msgid "The Engle-Granger test allows at most 6 series and was left out."
+msgstr "Engle-Granger检验最多支持6个序列，已省略。"
+
+msgid "Dependent variable: %s. The usual standard errors are not valid in this regression and are not shown."
+msgstr "被解释变量：%s。该回归中通常的标准误无效，故不显示。"
+
+msgid "H0: no cointegration. Critical values and p of MacKinnon for cointegration tests."
+msgstr "原假设：无协整。临界值与p值采用MacKinnon的协整检验值。"
+
+msgid "Engle-Granger residual"
+msgstr "Engle-Granger残差"
+
+msgid "H0 in each row: at most this many cointegrating relations. The sequential trace test at 5%% gives rank %d. %d observations, VAR(%d) in levels."
+msgstr "各行原假设：协整关系至多为此数。5%%水平的序贯迹检验给出秩为%d。%d个观测，水平值VAR(%d)。"
+
+msgid "The trace test finds no cointegration, so no error correction model is estimated. A VAR in first differences fits this case."
+msgstr "迹检验未发现协整，故不估计误差修正模型。此情形适合一阶差分VAR。"
+
+msgid "The cointegrating rank must be below the number of series (%d)."
+msgstr "协整秩必须小于序列个数（%d）。"
+
+msgid "The trace test indicates full rank: the series look stationary in levels, and no error correction model is estimated."
+msgstr "迹检验显示满秩：序列在水平值上看似平稳，不估计误差修正模型。"
+
+msgid "Relation %d"
+msgstr "关系%d"
+
+msgid "Normalisation: the first %d series have coefficient one or zero. Each relation is the sum of coefficient times term and is stationary."
+msgstr "标准化：前%d个序列的系数为1或0。每个关系是系数与项乘积之和，且为平稳。"
+
+msgid "The model imposes %d unit root(s); the largest other modulus of the companion matrix is %.3f."
+msgstr "模型施加了%d个单位根；伴随矩阵其余特征值的最大模为%.3f。"
+
+msgid "The error correction model is not stable beyond the imposed unit roots: check the rank and the lags."
+msgstr "除所施加的单位根外，误差修正模型仍不稳定：请检查秩与滞后阶数。"
+
+msgid "Johansen relation %d"
+msgstr "Johansen协整关系%d"
+
+msgid "Level relationship"
+msgstr "存在水平关系"
+
+msgid "No level relationship"
+msgstr "不存在水平关系"
+
+msgid "Inconclusive"
+msgstr "无法判定"
+
+msgid "ARDL(%s), dependent variable %s, %d observations from %s. Asymptotic critical values simulated after Pesaran, Shin and Smith."
+msgstr "ARDL(%s)，被解释变量%s，%d个观测（自%s起）。渐近临界值按Pesaran、Shin和Smith的设计模拟。"
+
+msgid "Critical values are tabulated for at most 6 regressors."
+msgstr "临界值表最多支持6个解释变量。"
+
+msgid "Adjustment coefficient: %.4f (SE %.4f). The long-run coefficients are meaningful only if there is a level relationship."
+msgstr "调整系数：%.4f（标准误%.4f）。仅当存在水平关系时长期系数才有意义。"
+
+msgid "Dependent variable: first difference of %s. The t value of the lagged level has the bounds distribution, not the usual one."
+msgstr "被解释变量：%s的一阶差分。滞后水平项的t值服从边界检验分布，而非通常分布。"
+
+msgid "The ARDL adjustment coefficient is not negative: the model does not return to a long-run relation."
+msgstr "ARDL调整系数不为负：模型不会回归长期关系。"
+
+msgid "The ARDL residuals are autocorrelated, which invalidates the bounds test: use more lags."
+msgstr "ARDL残差存在自相关，边界检验失效：请增加滞后阶数。"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "First period"
+msgstr "起始时期"
+
+msgid "Last period"
+msgstr "结束时期"
+
+msgid "Periods in the data"
+msgstr "数据中的期数"
+
+msgid "Missing periods"
+msgstr "缺失期数"
+
+msgid "Not checked"
+msgstr "未检查"
+
+msgid "All series"
+msgstr "全部序列"
+
+msgid "%d period(s) absent between %s and %s"
+msgstr "%2$s与%3$s之间缺少%1$d期"
+
+msgid "'%s' has no values."
+msgstr "'%s'没有任何数值。"
+
+msgid "%d missing value(s), at %s%s"
+msgstr "%d个缺失值（位于%s%s）"
+
+msgid "Periods or values are missing (see the table). Autocorrelations are not computed for the affected series, and the other time series analyses will not run on them."
+msgstr "存在缺失的时期或数值（见表）。相关序列不计算自相关，其他时间序列分析也无法对其运行。"
+
+msgid "Type the first period of the intervention (as written in the time variable, or the row number without one)."
+msgstr "请输入干预开始时期（写法与时间变量一致；无时间变量时填行号）。"
+
+msgid "Select a level change, a slope change or both."
+msgstr "请选择水平变化、斜率变化或两者。"
+
+msgid "The control series must differ from the outcome."
+msgstr "对照序列必须不同于结果序列。"
+
+msgid "At least 3 periods are needed before and after the intervention (found %d and %d)."
+msgstr "干预前后各至少需要3期（现为%d和%d）。"
+
+msgid "Difference"
+msgstr "差值"
+
+msgid "At the start"
+msgstr "开始时"
+
+msgid "After %d periods"
+msgstr "%d期后"
+
+msgid "At the end"
+msgstr "期末"
+
+msgid "All periods after"
+msgstr "干预后所有时期"
+
+msgid "The residuals are autocorrelated: standard errors for independent errors are not reliable."
+msgstr "残差存在自相关：假定独立的标准误不可靠。"
+
+msgid "Standard errors for independent errors."
+msgstr "假定误差独立的标准误。"
+
+msgid "Newey-West standard errors with %d lag(s)."
+msgstr "Newey-West标准误（滞后%d阶）。"
+
+msgid "Prais-Winsten estimates with AR(1) errors."
+msgstr "AR(1)误差的Prais-Winsten估计。"
+
+msgid "Time counts the periods from 1; the intervention starts at %s (period %d). Slope change counts from 0 at that period."
+msgstr "时间从1开始按期计数；干预始于%s（第%d期）。斜率变化从该期记0。"
+
+msgid "Difference is the outcome minus the control series; its level and slope changes are the controlled estimates."
+msgstr "“差值”是结果序列减对照序列；其水平与斜率变化即为对照后的估计。"
+
+msgid "The data end before %d periods after the start."
+msgstr "数据在干预开始%d期之前就结束了。"
+
+msgid "The change is an effect of the intervention only if nothing else changed at that time and the earlier trend would have continued."
+msgstr "仅当同一时间没有其他变化且原有趋势本会延续时，该变化才是干预的效应。"
+
+msgid "'%s' is not a time value in the same format as the time variable (for example %s)."
+msgstr "'%s'与时间变量的格式不一致（例如%s）。"
+
+msgid "'%s' is after the last period of the data (%s)."
+msgstr "'%s'晚于数据的最后一期（%s）。"
+
+msgid "Solid: fitted. Dashed: counterfactual without the intervention."
+msgstr "实线：拟合值。虚线：无干预时的反事实。"
+
+msgid "Breusch-Godfrey (autocorrelation)"
+msgstr "Breusch-Godfrey（自相关）"
+
+msgid "No autocorrelation up to lag %d"
+msgstr "直到%d阶无自相关"
+
+msgid "ARCH LM"
+msgstr "ARCH LM"
+
+msgid "No ARCH effects up to lag %d"
+msgstr "直到%d阶无ARCH效应"
+
+msgid "Breusch-Pagan (Koenker)"
+msgstr "Breusch-Pagan（Koenker）"
+
+msgid "Constant error variance"
+msgstr "误差方差恒定"
+
+msgid "Jarque-Bera"
+msgstr "Jarque-Bera"
+
+msgid "Normal errors"
+msgstr "误差服从正态分布"
+
+msgid "The dependent variable cannot also be a regressor; use lags of the dependent variable instead."
+msgstr "被解释变量不能同时作为解释变量；请改用其滞后项。"
+
+msgid "Classical standard errors; they are too small when the errors are autocorrelated."
+msgstr "经典标准误；误差自相关时会偏小。"
+
+msgid "Heteroskedasticity-robust (HC1) standard errors; they do not allow for autocorrelation."
+msgstr "异方差稳健（HC1）标准误；未考虑自相关。"
+
+msgid "Newey-West standard errors with %d lag(s), Bartlett weights and n/(n - k) adjustment."
+msgstr "Newey-West标准误（滞后%d阶，Bartlett权重，n/(n - k)调整）。"
+
+msgid "Sum of the coefficients of the variable divided by one minus the sum of the lagged dependent variable; delta method."
+msgstr "该变量系数之和除以（1减去被解释变量滞后系数之和）；delta方法。"
+
+msgid "The coefficients of the lagged dependent variable sum to one or more: there is no stable long-run effect."
+msgstr "被解释变量滞后系数之和大于等于1：不存在稳定的长期效应。"
+
+msgid "The residuals are autocorrelated: consider Newey-West standard errors or more lags."
+msgstr "残差存在自相关：请考虑使用Newey-West标准误或增加滞后阶数。"
+
+msgid "With lags of the dependent variable, autocorrelated errors make the coefficients inconsistent: add lags."
+msgstr "含被解释变量滞后项时，误差自相关会使系数不一致：请增加滞后阶数。"
+
+msgid "Too few observations for the requested lags."
+msgstr "观测数不足以支持所设滞后阶数。"
+
+msgid "CUSUM (5% bounds)"
+msgstr "CUSUM（5%界限）"
+
+msgid "Select at least one test. DF-GLS, KPSS and Zivot-Andrews need a constant or a trend."
+msgstr "请至少选择一种检验。DF-GLS、KPSS和Zivot-Andrews需要常数项或趋势。"
+
+msgid "DF-GLS, KPSS and Zivot-Andrews are not defined without deterministic terms and were left out."
+msgstr "不含确定性项时DF-GLS、KPSS和Zivot-Andrews无定义，已省略。"
+
+msgid "'%s' has %d values; unit root tests need at least 20."
+msgstr "'%s'只有%d个值；单位根检验至少需要20个。"
+
+msgid "'%s' has no variation around a straight line; it cannot be tested."
+msgstr "'%s'围绕直线没有任何波动，无法检验。"
+
+msgid "Stationarity not rejected"
+msgstr "不拒绝平稳"
+
+msgid "Stationarity rejected"
+msgstr "拒绝平稳"
+
+msgid "Unit root rejected"
+msgstr "拒绝单位根"
+
+msgid "Unit root not rejected"
+msgstr "不拒绝单位根"
+
+msgid "H0 of ADF, DF-GLS, Phillips-Perron and Zivot-Andrews: unit root. H0 of KPSS: stationarity."
+msgstr "ADF、DF-GLS、Phillips-Perron、Zivot-Andrews的原假设：有单位根。KPSS的原假设：平稳。"
+
+msgid "The first differences are tested with a constant only."
+msgstr "一阶差分只含常数项进行检验。"
+
+msgid "KPSS p-values are interpolated from four critical values and limited to the range 0.01 to 0.10."
+msgstr "KPSS的p值由四个临界值插值得到，限定在0.01至0.10。"
+
+msgid "Zivot-Andrews always includes a trend; Break is the first period of the new regime. Its H0 has no break."
+msgstr "Zivot-Andrews总是包含趋势；突变点是新区制的第一期。其原假设不含结构突变。"
+
+msgid "I(0): every selected test points to stationarity in levels. I(1): every test points to a unit root in levels and to stationarity in first differences. Otherwise the tests disagree."
+msgstr "I(0)：所选检验在水平值上都指向平稳。I(1)：所有检验在水平值上指向单位根、在一阶差分上指向平稳。否则检验结论不一致。"
+
+msgid "Zivot-Andrews is not counted."
+msgstr "Zivot-Andrews不计入。"
+
+msgid "Stationary"
+msgstr "平稳"
+
+msgid "Unit root"
+msgstr "单位根"
+
+msgid "Tests disagree"
+msgstr "检验结论不一致"
+
+msgid "I(2) or higher"
+msgstr "I(2)或更高"
+
+msgid "No clear answer"
+msgstr "无法明确判断"
+
+msgid "First difference"
+msgstr "一阶差分"
+
+msgid "ADF"
+msgstr "ADF"
+
+msgid "Phillips-Perron Z(t)"
+msgstr "Phillips-Perron Z(t)"
+
+msgid "Share due to a shock in"
+msgstr "来自下列冲击的份额"
+
+msgid "At most 8 endogenous series."
+msgstr "内生序列最多8个。"
+
+msgid "A variable cannot be both endogenous and exogenous."
+msgstr "同一变量不能既为内生又为外生。"
+
+msgid "The criterion chose no lags; a VAR(1) is estimated."
+msgstr "信息准则选择0阶；改为估计VAR(1)。"
+
+msgid "Smallest value at lag: FPE %d, AIC %d, HQIC %d, SBIC %d. All lags use the same %d observations."
+msgstr "各准则最小值所在阶数：FPE %d，AIC %d，HQIC %d，SBIC %d。各阶使用相同的%d个观测。"
+
+msgid "VAR(%d), estimated equation by equation from %s to %s. Standard errors and the residual covariance use T - m degrees of freedom."
+msgstr "VAR(%d)，对%s至%s逐方程估计。标准误和残差协方差的自由度为T - m。"
+
+msgid "All moduli are below one: the VAR is stable."
+msgstr "所有模均小于1：VAR是稳定的。"
+
+msgid "A modulus is one or more: the VAR is not stable."
+msgstr "存在大于等于1的模：VAR不稳定。"
+
+msgid "The VAR is not stable. Impulse responses and variance shares are unreliable: consider differences or the cointegration analysis."
+msgstr "VAR不稳定。脉冲响应和方差分解不可靠：请考虑差分或协整分析。"
+
+msgid "H0: no autocorrelation of the residuals at this lag."
+msgstr "原假设：该阶残差无自相关。"
+
+msgid "The residuals are autocorrelated: consider more lags."
+msgstr "残差存在自相关：请考虑增加滞后阶数。"
+
+msgid "All others"
+msgstr "其余全部"
+
+msgid "H0: the lags of the excluded variable do not help to predict the equation's variable. This is predictive causality only."
+msgstr "原假设：被排除变量的滞后项无助于预测该方程的变量。这只是预测意义上的因果。"
+
+msgid "Cholesky order:"
+msgstr "Cholesky顺序："
+
+msgid "One standard deviation shocks, Cholesky order: %s."
+msgstr "一个标准差的冲击；Cholesky顺序：%s。"
+
+msgid "Generalised responses to one standard deviation shocks; they do not depend on the order."
+msgstr "对一个标准差冲击的广义响应；不依赖变量顺序。"
+
+msgid "Shock:"
+msgstr "冲击："
+
+msgid "Share of forecast error variance"
+msgstr "预测误差方差份额"
+
+msgid "Shock"
+msgstr "冲击"

@@ -1,0 +1,129 @@
+name: tsunit
+title: Unit Root and Stationarity Tests
+jas: '1.2'
+version: 1.0.0
+menuGroup: TimeSeries
+menuSubgroup: Preliminary
+menuTitle: Unit Root Tests
+menuSubtitle: ADF, DF-GLS, Phillips-Perron, KPSS, Zivot-Andrews
+options:
+- name: data
+  type: Data
+- name: series
+  title: Series
+  type: Variables
+  suggested:
+  - continuous
+  permitted:
+  - numeric
+- name: time
+  title: Time variable (optional)
+  type: Variable
+  permitted:
+  - numeric
+  - factor
+  - id
+- name: freq
+  title: Frequency
+  type: List
+  options:
+  - name: auto
+    title: Automatic
+  - name: annual
+    title: Annual
+  - name: quarterly
+    title: Quarterly
+  - name: monthly
+    title: Monthly
+  - name: weekly
+    title: Weekly
+  - name: daily
+    title: Daily (trading days)
+  - name: other
+    title: Other
+  default: auto
+- name: logs
+  title: Natural logarithm
+  type: Bool
+  default: false
+- name: det
+  title: Deterministic terms
+  type: List
+  options:
+  - name: none
+    title: None
+  - name: constant
+    title: Constant
+  - name: trend
+    title: Constant and trend
+  default: constant
+- name: adf
+  title: Augmented Dickey-Fuller
+  type: Bool
+  default: true
+- name: dfgls
+  title: DF-GLS
+  type: Bool
+  default: false
+- name: pp
+  title: Phillips-Perron
+  type: Bool
+  default: true
+- name: kpss
+  title: KPSS
+  type: Bool
+  default: true
+- name: za
+  title: Zivot-Andrews
+  type: Bool
+  default: false
+- name: difference
+  title: Also test the first difference
+  type: Bool
+  default: true
+- name: lagMethod
+  title: Lag selection
+  type: List
+  options:
+  - name: aic
+    title: AIC
+  - name: bic
+    title: BIC
+  - name: fixed
+    title: Fixed
+  default: aic
+- name: lag
+  title: Number of lags
+  type: Integer
+  default: 1
+  min: 0
+  max: 200
+- name: maxLag
+  title: Maximum lag (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 200
+- name: bandwidth
+  title: Bandwidth for PP and KPSS (0 = automatic)
+  type: Integer
+  default: 0
+  min: 0
+  max: 200
+- name: zaBreak
+  title: Zivot-Andrews break in
+  type: List
+  options:
+  - name: intercept
+    title: Intercept
+  - name: trend
+    title: Trend
+  - name: both
+    title: Intercept and trend
+  default: intercept
+- name: zaTrim
+  title: Zivot-Andrews trimming
+  type: Number
+  default: 0.15
+  min: 0.05
+  max: 0.4

@@ -1,0 +1,345 @@
+name: tscoint
+title: Cointegration and Error Correction
+jrs: '1.1'
+items:
+- name: egCoef
+  title: Engle-Granger Cointegrating Regression
+  type: Table
+  visible: (eg)
+  refs:
+  - tsfamily
+  - engle1987
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - eg
+  - egDet
+  - lagMethod
+  - lag
+- name: egTest
+  title: Engle-Granger Test (ADF on the Residuals)
+  type: Table
+  rows: 1
+  visible: (eg)
+  refs:
+  - tsfamily
+  - engle1987
+  - mackinnon1994
+  columns:
+  - name: stat
+    title: Statistic
+    type: number
+  - name: cv1
+    title: 1%
+    type: number
+    superTitle: Critical Values
+  - name: cv5
+    title: 5%
+    type: number
+    superTitle: Critical Values
+  - name: cv10
+    title: 10%
+    type: number
+    superTitle: Critical Values
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lags
+    title: Lags
+    type: integer
+  - name: n
+    title: N
+    type: integer
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - eg
+  - egDet
+  - lagMethod
+  - lag
+- name: joRank
+  title: Johansen Tests of the Cointegrating Rank
+  type: Table
+  visible: (johansen)
+  refs:
+  - tsfamily
+  - johansen1995
+  - osterwald1992
+  columns:
+  - name: rank
+    title: Rank
+    type: integer
+  - name: lambda
+    title: Eigenvalue
+    type: number
+  - name: trace
+    title: Statistic
+    type: number
+    superTitle: Trace
+  - name: trace05
+    title: 5%
+    type: number
+    superTitle: Trace
+  - name: trace01
+    title: 1%
+    type: number
+    superTitle: Trace
+  - name: max
+    title: Statistic
+    type: number
+    superTitle: Maximum Eigenvalue
+  - name: max05
+    title: 5%
+    type: number
+    superTitle: Maximum Eigenvalue
+  - name: max01
+    title: 1%
+    type: number
+    superTitle: Maximum Eigenvalue
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - johansen
+  - lags
+  - joTrend
+- name: beta
+  title: Cointegrating Vectors (β)
+  type: Table
+  visible: (vecm)
+  refs:
+  - tsfamily
+  columns:
+  - name: ce
+    title: Equation
+    type: text
+    combineBelow: true
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: z
+    title: z
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - johansen
+  - lags
+  - joTrend
+  - vecm
+  - rank
+- name: alpha
+  title: Error Correction Equations
+  type: Table
+  visible: (vecm)
+  refs:
+  - tsfamily
+  columns:
+  - name: eq
+    title: Equation
+    type: text
+    combineBelow: true
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: z
+    title: z
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - johansen
+  - lags
+  - joTrend
+  - vecm
+  - rank
+- name: bounds
+  title: ARDL Bounds Test
+  type: Table
+  visible: (ardl)
+  refs:
+  - tsfamily
+  - pesaran2001
+  columns:
+  - name: test
+    title: Test
+    type: text
+  - name: value
+    title: Statistic
+    type: number
+  - name: a10
+    title: I(0)
+    type: number
+    superTitle: 10%
+  - name: b10
+    title: I(1)
+    type: number
+    superTitle: 10%
+  - name: a05
+    title: I(0)
+    type: number
+    superTitle: 5%
+  - name: b05
+    title: I(1)
+    type: number
+    superTitle: 5%
+  - name: a01
+    title: I(0)
+    type: number
+    superTitle: 1%
+  - name: b01
+    title: I(1)
+    type: number
+    superTitle: 1%
+  - name: result
+    title: Result at 5%
+    type: text
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - ardl
+  - ardlCase
+  - ardlLags
+  - maxLag
+  - ardlP
+  - ardlQ
+- name: longrun
+  title: ARDL Long-Run Coefficients
+  type: Table
+  visible: (ardl)
+  refs:
+  - tsfamily
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - ardl
+  - ardlCase
+  - ardlLags
+  - maxLag
+  - ardlP
+  - ardlQ
+- name: ec
+  title: ARDL Error Correction Form
+  type: Table
+  visible: (ecTable)
+  refs:
+  - tsfamily
+  columns:
+  - name: term
+    title: Term
+    type: text
+  - name: est
+    title: Estimate
+    type: number
+  - name: se
+    title: SE
+    type: number
+  - name: t
+    title: t
+    type: number
+  - name: p
+    title: p
+    type: number
+    format: zto,pvalue
+  - name: lo
+    title: Lower
+    type: number
+  - name: hi
+    title: Upper
+    type: number
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - ardl
+  - ardlCase
+  - ardlLags
+  - maxLag
+  - ardlP
+  - ardlQ
+  - ecTable
+- name: ectPlot
+  title: Cointegrating Relations
+  type: Image
+  width: 640
+  height: 320
+  renderFun: .plotEct
+  visible: (plot)
+  clearWith:
+  - series
+  - time
+  - freq
+  - logs
+  - johansen
+  - lags
+  - joTrend
+  - vecm
+  - rank
+  - eg
+  - egDet
+  - plot
