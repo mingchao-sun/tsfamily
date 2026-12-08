@@ -42,6 +42,7 @@ children:
     name: start
     label: First period of the intervention
     format: string
+    width: large
 - type: CollapseBox
   label: Model
   collapsed: false
