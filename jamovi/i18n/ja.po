@@ -212,7 +212,7 @@ msgid "Effect"
 msgstr "効果"
 
 msgid "Effect after this many periods"
-msgstr "この期間数後の効果"
+msgstr "効果を報告する時点（介入後の期間数）"
 
 msgid "Effect of the Intervention"
 msgstr "介入の効果"
@@ -290,7 +290,7 @@ msgid "First Time"
 msgstr "最初の時点"
 
 msgid "Fitted values"
-msgstr "予測値"
+msgstr "当てはめ値"
 
 msgid "Fixed"
 msgstr "固定"
@@ -299,7 +299,7 @@ msgid "Forecast Error Variance Decomposition"
 msgstr "予測誤差の分散分解"
 
 msgid "Form"
-msgstr "形"
+msgstr "系列の形"
 
 msgid "FPE"
 msgstr "FPE"
@@ -323,7 +323,7 @@ msgid "Heteroskedasticity-robust (HC1)"
 msgstr "不均一分散に頑健（HC1）"
 
 msgid "Horizon"
-msgstr "予測期間"
+msgstr "期間数（ホライズン）"
 
 msgid "HQIC"
 msgstr "HQIC"
@@ -518,7 +518,7 @@ msgid "Monthly data, 1969-1984. Time variable month; law = 1 once seat belts wer
 msgstr "月次データ、1969～1984年。時間変数はmonth。lawはシートベルト着用義務化後に1。"
 
 msgid "Multiple Equations"
-msgstr "多変量モデル"
+msgstr "複数方程式"
 
 msgid "Natural logarithm"
 msgstr "自然対数"
@@ -539,7 +539,7 @@ msgid "Number of lags"
 msgstr "ラグ数"
 
 msgid "Observed, Fitted and Counterfactual"
-msgstr "観測値・予測値・反事実"
+msgstr "観測値・当てはめ値・反事実"
 
 msgid "Ordinary differences"
 msgstr "通常の階差の回数"
@@ -572,7 +572,7 @@ msgid "Plots"
 msgstr "プロット"
 
 msgid "Points to"
-msgstr "示唆"
+msgstr "判定"
 
 msgid "Policy Evaluation"
 msgstr "政策評価"
@@ -596,7 +596,7 @@ msgid "R²"
 msgstr "R²"
 
 msgid "Random seed"
-msgstr "乱数の種"
+msgstr "乱数シード"
 
 msgid "Rank"
 msgstr "ランク"
@@ -611,7 +611,7 @@ msgid "Regressors"
 msgstr "説明変数"
 
 msgid "Report the effect after this many periods"
-msgstr "この期間数後の効果を報告する"
+msgstr "効果を報告する時点（介入後の期間数）"
 
 msgid "Residual autocorrelation"
 msgstr "残差の自己相関"
@@ -815,7 +815,7 @@ msgid "Zivot-Andrews"
 msgstr "Zivot-Andrews"
 
 msgid "Zivot-Andrews break in"
-msgstr "Zivot-Andrewsの変化点"
+msgstr "Zivot-Andrewsの構造変化の対象"
 
 msgid "Zivot-Andrews trimming"
 msgstr "Zivot-Andrewsの端の除外割合"
@@ -854,7 +854,7 @@ msgid "Too few observations for this number of series and lags."
 msgstr "この系列数とラグ数には観測が少なすぎます。"
 
 msgid "The levels of the series are collinear."
-msgstr "系列の水準が共線です。"
+msgstr "系列の水準の間に多重共線性があります。"
 
 msgid "The cointegrating rank must be between 1 and %d."
 msgstr "共和分ランクは1から%dの間にしてください。"
@@ -923,7 +923,7 @@ msgid "A seasonal difference needs quarterly, monthly, weekly or daily data (set
 msgstr "季節階差には四半期・月次・週次・日次のデータが必要です（頻度を指定してください）。"
 
 msgid "The regression is singular: a variable is constant or repeats other variables."
-msgstr "回帰が特異です。定数の変数か、他の変数と重複する変数があります。"
+msgstr "回帰の行列が特異です。定数の変数か、他の変数と重複する変数があります。"
 
 msgid "Too few observations for %d lag(s)."
 msgstr "ラグ%dには観測が少なすぎます。"
@@ -1004,10 +1004,10 @@ msgid "Johansen relation %d"
 msgstr "Johansenの共和分関係%d"
 
 msgid "Level relationship"
-msgstr "レベル関係あり"
+msgstr "水準関係あり"
 
 msgid "No level relationship"
-msgstr "レベル関係なし"
+msgstr "水準関係なし"
 
 msgid "Inconclusive"
 msgstr "判定できない"
@@ -1019,7 +1019,7 @@ msgid "Critical values are tabulated for at most 6 regressors."
 msgstr "臨界値の表は説明変数6個までです。"
 
 msgid "Adjustment coefficient: %.4f (SE %.4f). The long-run coefficients are meaningful only if there is a level relationship."
-msgstr "調整係数：%.4f（標準誤差%.4f）。長期係数はレベル関係がある場合にのみ意味を持ちます。"
+msgstr "調整係数：%.4f（標準誤差%.4f）。長期係数は水準関係がある場合にのみ意味を持ちます。"
 
 msgid "Dependent variable: first difference of %s. The t value of the lagged level has the bounds distribution, not the usual one."
 msgstr "被説明変数：%sの1階差。水準ラグのt値は通常の分布ではなくバウンズ検定の分布に従います。"
@@ -1121,7 +1121,7 @@ msgid "'%s' is after the last period of the data (%s)."
 msgstr "'%s'はデータの最後の期間（%s）より後です。"
 
 msgid "Solid: fitted. Dashed: counterfactual without the intervention."
-msgstr "実線：予測値。破線：介入がない場合の反事実。"
+msgstr "実線：当てはめ値。破線：介入がない場合の反事実。"
 
 msgid "Breusch-Godfrey (autocorrelation)"
 msgstr "Breusch-Godfrey（自己相関）"

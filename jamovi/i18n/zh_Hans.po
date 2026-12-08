@@ -116,7 +116,7 @@ msgid "Canadian labour market"
 msgstr "加拿大劳动力市场"
 
 msgid "Classical"
-msgstr "经典"
+msgstr "普通"
 
 msgid "Coefficients"
 msgstr "系数"
@@ -212,7 +212,7 @@ msgid "Effect"
 msgstr "效应"
 
 msgid "Effect after this many periods"
-msgstr "若干期后的效应"
+msgstr "报告干预后第几期的效应"
 
 msgid "Effect of the Intervention"
 msgstr "干预效应"
@@ -572,7 +572,7 @@ msgid "Plots"
 msgstr "图形"
 
 msgid "Points to"
-msgstr "指向"
+msgstr "判断"
 
 msgid "Policy Evaluation"
 msgstr "政策评估"
@@ -590,7 +590,7 @@ msgid "Quarterly Danish data, 1974Q1-1987Q3 (urca package). Time variable quarte
 msgstr "丹麦季度数据，1974Q1–1987Q3（urca包）。时间变量为quarter。"
 
 msgid "Quarterly data 1980Q1-2000Q4 (vars package). e employment, prod labour productivity, rw real wage, U unemployment rate."
-msgstr "季度数据，1980Q1–2000Q4（vars包）。e就业，prod劳动生产率，rw实际工资，U失业率。"
+msgstr "季度数据，1980Q1–2000Q4（vars包）。e：就业，prod：劳动生产率，rw：实际工资，U：失业率。"
 
 msgid "R²"
 msgstr "R²"
@@ -611,7 +611,7 @@ msgid "Regressors"
 msgstr "解释变量"
 
 msgid "Report the effect after this many periods"
-msgstr "报告若干期后的效应"
+msgstr "报告干预后第几期的效应"
 
 msgid "Residual autocorrelation"
 msgstr "残差自相关"
@@ -1151,7 +1151,7 @@ msgid "The dependent variable cannot also be a regressor; use lags of the depend
 msgstr "被解释变量不能同时作为解释变量；请改用其滞后项。"
 
 msgid "Classical standard errors; they are too small when the errors are autocorrelated."
-msgstr "经典标准误；误差自相关时会偏小。"
+msgstr "普通标准误；误差自相关时会偏小。"
 
 msgid "Heteroskedasticity-robust (HC1) standard errors; they do not allow for autocorrelation."
 msgstr "异方差稳健（HC1）标准误；未考虑自相关。"
@@ -1160,7 +1160,7 @@ msgid "Newey-West standard errors with %d lag(s), Bartlett weights and n/(n - k)
 msgstr "Newey-West标准误（滞后%d阶，Bartlett权重，n/(n - k)调整）。"
 
 msgid "Sum of the coefficients of the variable divided by one minus the sum of the lagged dependent variable; delta method."
-msgstr "该变量系数之和除以（1减去被解释变量滞后系数之和）；delta方法。"
+msgstr "该变量系数之和除以（1减去被解释变量滞后系数之和）；Delta法。"
 
 msgid "The coefficients of the lagged dependent variable sum to one or more: there is no stable long-run effect."
 msgstr "被解释变量滞后系数之和大于等于1：不存在稳定的长期效应。"
