@@ -117,7 +117,7 @@
                 "加拿大劳动力市场"
             ],
             "Classical": [
-                "经典"
+                "普通"
             ],
             "Coefficients": [
                 "系数"
@@ -213,7 +213,7 @@
                 "效应"
             ],
             "Effect after this many periods": [
-                "若干期后的效应"
+                "报告干预后第几期的效应"
             ],
             "Effect of the Intervention": [
                 "干预效应"
@@ -573,7 +573,7 @@
                 "图形"
             ],
             "Points to": [
-                "指向"
+                "判断"
             ],
             "Policy Evaluation": [
                 "政策评估"
@@ -591,7 +591,7 @@
                 "丹麦季度数据，1974Q1–1987Q3（urca包）。时间变量为quarter。"
             ],
             "Quarterly data 1980Q1-2000Q4 (vars package). e employment, prod labour productivity, rw real wage, U unemployment rate.": [
-                "季度数据，1980Q1–2000Q4（vars包）。e就业，prod劳动生产率，rw实际工资，U失业率。"
+                "季度数据，1980Q1–2000Q4（vars包）。e：就业，prod：劳动生产率，rw：实际工资，U：失业率。"
             ],
             "R²": [
                 "R²"
@@ -612,7 +612,7 @@
                 "解释变量"
             ],
             "Report the effect after this many periods": [
-                "报告若干期后的效应"
+                "报告干预后第几期的效应"
             ],
             "Residual autocorrelation": [
                 "残差自相关"
@@ -1152,7 +1152,7 @@
                 "被解释变量不能同时作为解释变量；请改用其滞后项。"
             ],
             "Classical standard errors; they are too small when the errors are autocorrelated.": [
-                "经典标准误；误差自相关时会偏小。"
+                "普通标准误；误差自相关时会偏小。"
             ],
             "Heteroskedasticity-robust (HC1) standard errors; they do not allow for autocorrelation.": [
                 "异方差稳健（HC1）标准误；未考虑自相关。"
@@ -1161,7 +1161,7 @@
                 "Newey-West标准误（滞后%d阶，Bartlett权重，n/(n - k)调整）。"
             ],
             "Sum of the coefficients of the variable divided by one minus the sum of the lagged dependent variable; delta method.": [
-                "该变量系数之和除以（1减去被解释变量滞后系数之和）；delta方法。"
+                "该变量系数之和除以（1减去被解释变量滞后系数之和）；Delta法。"
             ],
             "The coefficients of the lagged dependent variable sum to one or more: there is no stable long-run effect.": [
                 "被解释变量滞后系数之和大于等于1：不存在稳定的长期效应。"

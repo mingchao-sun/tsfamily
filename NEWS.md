@@ -1,4 +1,4 @@
-# tsfamily 1.0.0 (release candidate, not yet published)
+# tsfamily 1.0.0
 
 First version, with English, Japanese and Chinese interface and documentation.
 

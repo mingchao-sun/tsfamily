@@ -213,7 +213,7 @@
                 "効果"
             ],
             "Effect after this many periods": [
-                "この期間数後の効果"
+                "効果を報告する時点（介入後の期間数）"
             ],
             "Effect of the Intervention": [
                 "介入の効果"
@@ -291,7 +291,7 @@
                 "最初の時点"
             ],
             "Fitted values": [
-                "予測値"
+                "当てはめ値"
             ],
             "Fixed": [
                 "固定"
@@ -300,7 +300,7 @@
                 "予測誤差の分散分解"
             ],
             "Form": [
-                "形"
+                "系列の形"
             ],
             "FPE": [
                 "FPE"
@@ -324,7 +324,7 @@
                 "不均一分散に頑健（HC1）"
             ],
             "Horizon": [
-                "予測期間"
+                "期間数（ホライズン）"
             ],
             "HQIC": [
                 "HQIC"
@@ -519,7 +519,7 @@
                 "月次データ、1969～1984年。時間変数はmonth。lawはシートベルト着用義務化後に1。"
             ],
             "Multiple Equations": [
-                "多変量モデル"
+                "複数方程式"
             ],
             "Natural logarithm": [
                 "自然対数"
@@ -540,7 +540,7 @@
                 "ラグ数"
             ],
             "Observed, Fitted and Counterfactual": [
-                "観測値・予測値・反事実"
+                "観測値・当てはめ値・反事実"
             ],
             "Ordinary differences": [
                 "通常の階差の回数"
@@ -573,7 +573,7 @@
                 "プロット"
             ],
             "Points to": [
-                "示唆"
+                "判定"
             ],
             "Policy Evaluation": [
                 "政策評価"
@@ -597,7 +597,7 @@
                 "R²"
             ],
             "Random seed": [
-                "乱数の種"
+                "乱数シード"
             ],
             "Rank": [
                 "ランク"
@@ -612,7 +612,7 @@
                 "説明変数"
             ],
             "Report the effect after this many periods": [
-                "この期間数後の効果を報告する"
+                "効果を報告する時点（介入後の期間数）"
             ],
             "Residual autocorrelation": [
                 "残差の自己相関"
@@ -816,7 +816,7 @@
                 "Zivot-Andrews"
             ],
             "Zivot-Andrews break in": [
-                "Zivot-Andrewsの変化点"
+                "Zivot-Andrewsの構造変化の対象"
             ],
             "Zivot-Andrews trimming": [
                 "Zivot-Andrewsの端の除外割合"
@@ -855,7 +855,7 @@
                 "この系列数とラグ数には観測が少なすぎます。"
             ],
             "The levels of the series are collinear.": [
-                "系列の水準が共線です。"
+                "系列の水準の間に多重共線性があります。"
             ],
             "The cointegrating rank must be between 1 and %d.": [
                 "共和分ランクは1から%dの間にしてください。"
@@ -924,7 +924,7 @@
                 "季節階差には四半期・月次・週次・日次のデータが必要です（頻度を指定してください）。"
             ],
             "The regression is singular: a variable is constant or repeats other variables.": [
-                "回帰が特異です。定数の変数か、他の変数と重複する変数があります。"
+                "回帰の行列が特異です。定数の変数か、他の変数と重複する変数があります。"
             ],
             "Too few observations for %d lag(s).": [
                 "ラグ%dには観測が少なすぎます。"
@@ -1005,10 +1005,10 @@
                 "Johansenの共和分関係%d"
             ],
             "Level relationship": [
-                "レベル関係あり"
+                "水準関係あり"
             ],
             "No level relationship": [
-                "レベル関係なし"
+                "水準関係なし"
             ],
             "Inconclusive": [
                 "判定できない"
@@ -1020,7 +1020,7 @@
                 "臨界値の表は説明変数6個までです。"
             ],
             "Adjustment coefficient: %.4f (SE %.4f). The long-run coefficients are meaningful only if there is a level relationship.": [
-                "調整係数：%.4f（標準誤差%.4f）。長期係数はレベル関係がある場合にのみ意味を持ちます。"
+                "調整係数：%.4f（標準誤差%.4f）。長期係数は水準関係がある場合にのみ意味を持ちます。"
             ],
             "Dependent variable: first difference of %s. The t value of the lagged level has the bounds distribution, not the usual one.": [
                 "被説明変数：%sの1階差。水準ラグのt値は通常の分布ではなくバウンズ検定の分布に従います。"
@@ -1122,7 +1122,7 @@
                 "'%s'はデータの最後の期間（%s）より後です。"
             ],
             "Solid: fitted. Dashed: counterfactual without the intervention.": [
-                "実線：予測値。破線：介入がない場合の反事実。"
+                "実線：当てはめ値。破線：介入がない場合の反事実。"
             ],
             "Breusch-Godfrey (autocorrelation)": [
                 "Breusch-Godfrey（自己相関）"

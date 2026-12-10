@@ -22,7 +22,7 @@ Documentation with sample data, expected results and method notes: [docs/](docs/
 - **From source** (needs R and `jmvtools`; adjust the path to your jamovi folder):
 
 ```r
-jmvtools::install(home = "C:/Program Files/jamovi 28.17.0.0")
+jmvtools::install(home = "C:/Program Files/jamovi 28.21.0.0")
 ```
 
 ## Use from R
